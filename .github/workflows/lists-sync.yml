@@ -8,7 +8,9 @@ name: Sanctions list sync
 # Why here and not in the Worker: the files are 17-30 MB, more than a Workers Free scheduled invocation can parse.
 on:
   schedule:
-    - cron: '23 10 * * *'
+    # GitHub starts scheduled runs about 9 hours late here, so a 17:23 UTC schedule lands the commit in the early UTC morning, when D1's
+    # daily read allowance is fresh and the Cloudflare build that applies the migration can succeed (it fails once the day's reads are used up).
+    - cron: '23 17 * * *'
   workflow_dispatch:
 
 permissions:

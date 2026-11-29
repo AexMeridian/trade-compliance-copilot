@@ -59,7 +59,7 @@ everydayRoute.get('/everyday', async (c) => {
   ]);
   const ids = [...EVERYDAY_SERIES.map((s) => s.id), 'BLS:CPI', 'BLS:IMPORT_PX', 'TREAS:CUSTOMS_GROSS', 'TREAS:CUSTOMS_NET'];
   const [{ results }, meta, overlays] = await Promise.all([
-    c.env.DB.prepare(`SELECT series_id, obs_date, value FROM market_series WHERE series_id IN (${ids.map((_, i) => `?${i + 1}`).join(',')}) ORDER BY series_id, obs_date`)
+    c.env.DB.prepare(`SELECT series_id, obs_date, value FROM market_series WHERE series_id IN (${ids.map((_, i) => `?${i + 1}`).join(',')}) AND obs_date >= date('now', '-6 years') ORDER BY series_id, obs_date`)
       .bind(...ids)
       .all<{ series_id: string; obs_date: string; value: number }>()
       .catch(() => ({ results: [] as { series_id: string; obs_date: string; value: number }[] })),
@@ -210,7 +210,7 @@ everydayRoute.get('/adcvd', async (c) => {
 everydayRoute.get('/freight', async (c) => {
   lazyRefresh(c, [refreshIfStale(c.env, 'freight', 24 * HOURS, () => refreshFreight(c.env))]);
   const ids = [GSCPI_ID, ...CHOKEPOINTS.map((k) => pwId(k.portid))];
-  const { results } = await c.env.DB.prepare(`SELECT series_id, obs_date, value FROM market_series WHERE series_id IN (${ids.map((_, i) => `?${i + 1}`).join(',')}) ORDER BY series_id, obs_date`)
+  const { results } = await c.env.DB.prepare(`SELECT series_id, obs_date, value FROM market_series WHERE series_id IN (${ids.map((_, i) => `?${i + 1}`).join(',')}) AND obs_date >= date('now', '-6 years') ORDER BY series_id, obs_date`)
     .bind(...ids)
     .all<{ series_id: string; obs_date: string; value: number }>()
     .catch(() => ({ results: [] as { series_id: string; obs_date: string; value: number }[] }));

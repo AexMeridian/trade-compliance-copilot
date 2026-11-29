@@ -8,13 +8,16 @@ import { FEE_DATA_AS_OF } from '../customsFees.js';
 import { changeGate, storedFingerprint } from './changeGate.js';
 
 export async function curatedBaselines(env: Env): Promise<Partial<Record<CuratedProgram, string>>> {
-  const [overlays, usmca, chart, eccn] = await Promise.all([
-    env.DB.prepare(`SELECT substr(program, 1, 6) AS p, MAX(data_as_of) AS d FROM tariff_overlays GROUP BY substr(program, 1, 6)`).all<{ p: string; d: string }>(),
+  const [overlays, china, usmca, chart, eccn] = await Promise.all([
+    // The ~10,000 China Section 301 lines are left out of the grouping (they would be scanned in full) and read as one newest date.
+    env.DB.prepare(`SELECT substr(program, 1, 6) AS p, MAX(data_as_of) AS d FROM tariff_overlays WHERE program < 'sec301_china' OR program > 'sec301_china' GROUP BY substr(program, 1, 6)`).all<{ p: string; d: string }>(),
+    env.DB.prepare(`SELECT data_as_of AS d FROM tariff_overlays WHERE program = 'sec301_china' ORDER BY data_as_of DESC LIMIT 1`).first<{ d: string | null }>(),
     env.DB.prepare(`SELECT MAX(last_updated) AS d FROM usmca_rules`).first<{ d: string | null }>(),
     env.DB.prepare(`SELECT MAX(last_updated) AS d FROM country_chart`).first<{ d: string | null }>(),
     env.DB.prepare(`SELECT MAX(last_updated) AS d FROM eccn_entries`).first<{ d: string | null }>(),
   ]);
   const byPrefix = new Map(overlays.results.map((r) => [r.p, r.d]));
+  if (china?.d && (byPrefix.get('sec301') ?? '') < china.d) byPrefix.set('sec301', china.d);
   const out: Partial<Record<CuratedProgram, string>> = { customs_fees: FEE_DATA_AS_OF };
   if (byPrefix.has('sec232')) out.sec232 = byPrefix.get('sec232');
   if (byPrefix.has('sec301')) out.sec301 = byPrefix.get('sec301');

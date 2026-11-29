@@ -3,7 +3,7 @@
 Everything that Claude Code and VS Code cannot do on their own: dashboard settings, account actions, paid actions, decisions and reviews that need a person.
 Claude keeps this file current. When a new item comes up it is added here, and when you finish one it moves to "Done".
 
-Last updated: 2026-11-23 (after the expert audit fixes and round two of data work)
+Last updated: 2026-11-28 (D1 read-limit fixes; item 31)
 
 ## Start here: everything you need to do, in order
 
@@ -58,6 +58,7 @@ Verified 2026-11-23 from the live site: the deploy of f760e08 is live and its mi
 ---
 
 The sections below are the detailed reference list (older items; where they conflict with the section above, the section above is current).
+31. **Free D1 daily read limit (5,000,000 rows read; resets at 00:00 UTC, which is 5pm MST):** Cloudflare's daily warning email means the site is close to the limit. Code changes (2026-11-28) cache the heavy answers in the database for hours and add indexes, so a normal day should use well under 1 million. Two things only you can do: (a) **Rule for deploys:** when the day's reads run out, D1 rejects the migrations that every deploy applies, so the Cloudflare build fails ("Workers Builds" red on GitHub) and nothing new goes live. If a build is red, open Cloudflare, Workers and Pages, the project, Deployments, read the build log, and click Retry after 5pm MST. Pushing in the evening (after 5pm MST) is safest. (b) **Check it worked** a day after the next deploy: Cloudflare, Storage and Databases, D1, trade-compliance-db, Metrics. Rows read should be far below 1M; the Query insights table (scroll down) should show small "Rows read" numbers. If not, send Claude a screenshot of that table. Also open GitHub, the repo's Actions tab and the latest commit's checks to confirm "Workers Builds" is green after each push.
 
 ## Do now, in this order
 

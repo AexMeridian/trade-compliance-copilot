@@ -1,4 +1,5 @@
 import type { Env } from '../types/env.js';
+import { cachedAggregate } from './pulse/aggregateCache.js';
 import { normalizeName } from './normalize.js';
 import { expandTradeTerms } from './htsSynonyms.js';
 
@@ -582,7 +583,11 @@ let overlaysMemo: { at: number; rows: Promise<TariffOverlayRow[]> } | null = nul
 function loadOverlays(env: Env): Promise<TariffOverlayRow[]> {
   if (!overlaysMemo || Date.now() - overlaysMemo.at > 5 * 60_000) {
     // The China Section 301 product lines (program sec301_china, about 10,000 rows) are read per code by getApplicableOverlays, not held here.
-    const rows = env.DB.prepare(`SELECT * FROM tariff_overlays WHERE program <> 'sec301_china'`).all<TariffOverlayRow>().then((r) => r.results);
+    // `program <> x` cannot use the program index and read every row, China lines included; two ranges skip them. The answer is also
+    // kept in a database row for 30 minutes, because a fresh instance (they are recycled constantly) would otherwise re-read it.
+    const rows = cachedAggregate(env, 'overlays-non-china', 30 * 60_000, () =>
+      env.DB.prepare(`SELECT * FROM tariff_overlays WHERE program < 'sec301_china' OR program > 'sec301_china'`).all<TariffOverlayRow>().then((r) => r.results)
+    );
     overlaysMemo = { at: Date.now(), rows };
     rows.catch(() => {
       if (overlaysMemo?.rows === rows) overlaysMemo = null;
