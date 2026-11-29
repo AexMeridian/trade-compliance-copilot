@@ -6,7 +6,7 @@ const PLACES = [
   { to: '/hard-power', title: 'Hard Power', text: 'Tariffs, sanctions, reserves and spending: where economic and military weight sits.' },
   { to: '/soft-power', title: 'Soft Power', text: 'Opinion, culture, students and aid: how countries are seen and who they reach.' },
   { to: '/calculator', title: 'Compliance calculator (Beta)', text: 'Work through a shipment: duties, sanctions and export-control checks, with sources.' },
-  { to: '/?tab=guide', title: 'Guide for newcomers', text: 'How to read the front page, in plain English.' },
+  { to: '/?tab=guide', title: 'Guide for newcomers', text: 'How to read the front page.' },
   { to: '/methodology', title: 'Methodology and sources', text: 'Where every number comes from and what it leaves out.' },
 ];
 

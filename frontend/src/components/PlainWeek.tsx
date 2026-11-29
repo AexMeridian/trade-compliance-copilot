@@ -3,7 +3,7 @@ import type { PulseAction } from '../types/pulse';
 import { rankSignals } from './PulseTopSignals';
 import { friendlyDate, plainSummary } from '../lib/pulsePlain';
 
-// "This week in plain English" and a front door for non-specialists, at the top of the Wire (user testing: ordinary visitors met a
+// "This week, explained" and a front door for non-specialists, at the top of the Wire (user testing: ordinary visitors met a
 // globe and Federal Register titles first, and never found the pages written for them). The three items are the same ranking as
 // "What matters most", from the last seven days, each with its plain one-line summary. Fixed wording, no model.
 const DAY = 86_400_000;
@@ -12,9 +12,9 @@ export function PlainWeek({ actions }: { actions: PulseAction[] }) {
   const since = new Date(Date.now() - 7 * DAY).toISOString().slice(0, 10);
   const top = rankSignals(actions.filter((a) => a.publication_date >= since), 3);
   return (
-    <section aria-label="This week in plain English" className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
+    <section aria-label="This week, explained" className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
       <div className="border border-hairline bg-paper-raised px-5 py-4 lg:col-span-2">
-        <h2 className="text-lg font-semibold text-ink">This week in plain English</h2>
+        <h2 className="text-lg font-semibold text-ink">This week, explained</h2>
         {top.length === 0 ? (
           <p className="mt-2 text-[15px] text-ink-muted">No major new U.S. trade actions in the last seven days.</p>
         ) : (

@@ -208,7 +208,7 @@ function ClassificationStep({ caseFile, onDone, onError }: { caseFile: CaseFile;
   return (
     <StepShell title="Classification">
       <label className="block text-sm text-ink-muted">
-        Describe the product in plain English
+        Describe the product in your own words
         <textarea
           value={description}
           onChange={(e) => setDescription(e.target.value)}

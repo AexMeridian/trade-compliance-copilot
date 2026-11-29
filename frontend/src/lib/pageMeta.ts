@@ -23,7 +23,7 @@ export interface PageMeta {
 }
 
 const HOME_DESCRIPTION =
-  "What's changing in world trade, in plain English. New U.S. tariff, sanctions and export-control actions from the Federal Register, with currencies, economic data and trade news, and a sourced Beta compliance calculator. Free, no sign-up.";
+  "What's changing in world trade, explained simply. New U.S. tariff, sanctions and export-control actions from the Federal Register, with currencies, economic data and trade news, and a sourced Beta compliance calculator. Free, no sign-up.";
 
 // Pages with their own share-preview image (frontend/public/og/<slug>.png, 1200 x 630).
 const OG_IMAGE: Record<string, string> = {
@@ -45,13 +45,13 @@ const PAGES: Record<string, { title: string; description: string }> = {
     title: 'Soft Power: attitudes, culture, values and aid',
     description: 'What draws people to a country: published polls on views of the U.S. and China, students, tourism, science, governance, aid and UN voting, by country and year, with no combined score.',
   },
-  '/basics': { title: 'Trade in plain English', description: 'Start here if you are not a trade professional: prices and tariffs, small packages from abroad, a free tariff lookup, the U.S. and China side by side, and a glossary.' },
+  '/basics': { title: 'Trade, explained simply', description: 'Start here if you are not a trade professional: prices and tariffs, small packages from abroad, a free tariff lookup, the U.S. and China side by side, and a glossary.' },
   '/dashboard': { title: 'Dashboard', description: 'What is going on in the economy, trade, politics and the world right now, in plain words, with the source and date for every number.' },
   '/today': { title: 'Dashboard', description: 'What is going on in the economy, trade, politics and the world right now, in plain words, with the source and date for every number.' },
   '/prices': { title: 'Tariffs and your wallet', description: 'Official price changes for groceries, medicine, appliances, cars, clothes and toys, jobs in steel and cars with tariff dates marked, and the customs duties collected each month.' },
   '/lookup': { title: 'Tariff lookup', description: 'Free tariff lookup: search a product by words or HTS code, pick the country it is made in, and see every modeled U.S. tariff layer added up. No account, no AI.' },
   '/de-minimis': { title: 'Small packages from abroad now pay duty', description: 'What happened to the $800 de minimis exemption, when it changed, who collects the duty on packages, and what buyers abroad pay.' },
-  '/glossary': { title: 'Glossary', description: 'Tariff, HTS, de minimis, sanctions, export controls, CPI and every other term on Aex Terminal, in plain English.' },
+  '/glossary': { title: 'Glossary', description: 'Tariff, HTS, de minimis, sanctions, export controls, CPI and every other term on Aex Terminal, defined simply.' },
   '/us-china': { title: 'The United States and China, side by side', description: 'Every measure Aex Terminal holds for both countries, economy, military, trade, knowledge and global opinion, with year, rank and source.' },
   '/changes': { title: 'What changed on the sanctions lists', description: 'Parties added to and removed from the OFAC SDN list, the Entity List and other screening lists, the UN list and the UK list, day by day, with a permalink per day and an RSS feed.' },
   '/about': { title: 'About', description: 'Who runs Aex Terminal, what it covers, where its data comes from and how it is kept accurate.' },
@@ -100,7 +100,7 @@ export function pageMeta(pathname: string, tab: string | null, tabLabel: string 
   if (clean === '/') {
     const onTab = tab && tab !== 'overview' && tabLabel;
     return {
-      title: onTab ? `${tabLabel} | ${SITE_NAME}` : `${SITE_NAME}: U.S. tariffs, sanctions, markets and trade news in plain English`,
+      title: onTab ? `${tabLabel} | ${SITE_NAME}` : `${SITE_NAME}: U.S. tariffs, sanctions, markets and trade news, explained simply`,
       description: HOME_DESCRIPTION,
       canonical: `${SITE_ORIGIN}/${onTab ? `?tab=${encodeURIComponent(tab)}` : ''}`,
       indexable: true,

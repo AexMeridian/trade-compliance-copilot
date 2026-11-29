@@ -68,7 +68,7 @@ const QA: [string, string][] = [
   ],
   [
     'Does it use AI?',
-    'No. Every number, ranking, plain-English sentence and topic label on this page comes from fixed rules applied to the source data. (The separate Compliance calculator is a different tool and does use AI.)',
+    'No. Every number, ranking, short sentence and topic label on this page comes from fixed rules applied to the source data. (The separate Compliance calculator is a different tool and does use AI.)',
   ],
   [
     'Why are some market numbers a day old?',
@@ -109,7 +109,7 @@ export function PulseGuide({ status }: { status: PulseHome['status'] | null }) {
       <Section title="How to use it">
         <ol className="list-decimal space-y-2 pl-5">
           <li>
-            <span className="text-ink">Start with "This week in plain English" near the top.</span> It sums up the most important new U.S. trade actions of the
+            <span className="text-ink">Start with "This week, explained" near the top.</span> It sums up the most important new U.S. trade actions of the
             last seven days in a sentence each. New to all this? The "New here?" box beside it links to pages written for everyone.
           </li>
           <li>

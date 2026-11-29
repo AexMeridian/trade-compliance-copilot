@@ -11,7 +11,7 @@ const SOURCES: { name: string; used: string; terms: string; coverageKey?: keyof 
   {
     name: 'Federal Register (federalregister.gov)',
     used: 'Every U.S. trade action on this page: title, agency, document type, dates and abstract.',
-    terms: 'Official U.S. government publication. Public information; we add topic labels and a plain-English sentence.',
+    terms: 'Official U.S. government publication. Public information; we add topic labels and a short sentence.',
     coverageKey: 'federal_register',
   },
   {
@@ -72,7 +72,7 @@ export function AboutBody() {
       <h2 className="display border-t-2 border-ink pt-4 text-3xl text-ink">About {SITE.name}</h2>
       <p className="mt-3 text-base text-ink">
         {SITE.name} tracks what governments have published about trade: new U.S. tariff, sanctions and export-control notices, how they reach other
-        countries, and the markets and news around them, in plain English and with a source on every item. It is free and needs no sign-up.
+        countries, and the markets and news around them, explained simply and with a source on every item. It is free and needs no sign-up.
       </p>
       <p className="mt-3">
         It is published by {SITE.legalName || SITE.operator}
@@ -129,7 +129,7 @@ export function AboutBody() {
           whenever State publishes anything. A document matching none of the rules is labelled "Other."
         </li>
         <li>
-          <span className="text-ink">The plain-English sentence</span> on each action is a template filled from its document type, agency, topic label, dates
+          <span className="text-ink">The short sentence</span> on each action is a template filled from its document type, agency, topic label, dates
           and countries. It does not describe what the document says beyond those fields, so always open the official document for the details.
         </li>
         <li>

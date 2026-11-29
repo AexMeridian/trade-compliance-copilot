@@ -27,7 +27,7 @@ export interface SearchEntry {
 const PAGES: SearchEntry[] = [
   {
     id: 'basics',
-    title: 'Basics: trade in plain English',
+    title: 'Basics: trade, explained simply',
     description: 'Start here if you are not a trade professional: prices, small packages, tariff lookup, U.S. vs China, glossary.',
     keywords: ['start', 'beginner', 'explain', 'simple', 'help'],
     type: 'Page',
@@ -36,7 +36,7 @@ const PAGES: SearchEntry[] = [
   {
     id: 'dashboard',
     title: 'Dashboard: what is going on right now',
-    description: 'One plain-English page: new trade notices, prices, the dollar, sanctions changes, headlines and travel warnings, with a source and date on every number.',
+    description: 'One easy-to-read page: new trade notices, prices, the dollar, sanctions changes, headlines and travel warnings, with a source and date on every number.',
     keywords: ['today', 'dashboard', 'news', 'what is happening', 'world', 'summary', 'briefing', 'overview', 'my countries'],
     type: 'Page',
     url: '/dashboard',
@@ -60,7 +60,7 @@ const PAGES: SearchEntry[] = [
   {
     id: 'glossary',
     title: 'Glossary',
-    description: 'Every term on the site in plain English: tariff, HTS, de minimis, sanctions, CPI and more.',
+    description: 'Every term on the site, defined simply: tariff, HTS, de minimis, sanctions, CPI and more.',
     keywords: ['definition', 'define', 'meaning', 'what is', 'terms', 'sanction', 'tariff'],
     type: 'Page',
     url: '/glossary',

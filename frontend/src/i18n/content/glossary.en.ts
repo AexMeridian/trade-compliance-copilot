@@ -7,7 +7,7 @@ export const GLOSSARY_EN: GlossaryContent = {
   breadcrumbBasics: 'Basics',
   breadcrumbPage: 'Glossary',
   h1: 'Glossary',
-  intro: 'The words used on this site, in plain English.',
+  intro: 'The words used on this site, defined simply.',
   filterPlaceholder: 'Filter, for example: tariff',
   filterLabel: 'Filter the glossary',
   noMatch: 'No term matches',
