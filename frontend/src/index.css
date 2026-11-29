@@ -499,6 +499,20 @@
 .stage .hero-horizon {
   background: radial-gradient(ellipse 70% 38% at 50% 108%, rgba(34, 211, 238, 0.26) 0%, rgba(34, 211, 238, 0) 100%);
 }
+/* The front page's own look: a graphite sky with an amber glow, set on the hero section only (other globes keep the night-blue sky).
+   The doubled :root raises the specificity above theme-midnight.css's :root[data-theme] .stage tokens and section.bg-hero-bg gradient. */
+:root:root .stage.stage-graphite {
+  --color-hero-bg: #0c0d10;
+  --hero-mask-rgb: 12, 13, 16;
+  --hero-glow-rgb: 245, 158, 11;
+  --hero-glow-alpha: 0.3;
+}
+.stage.stage-graphite.bg-hero-bg {
+  background-image: radial-gradient(120% 90% at 85% 0%, #272a32 0%, #14161b 55%, #0b0c0f 100%);
+}
+.stage.stage-graphite .hero-horizon {
+  background: radial-gradient(ellipse 70% 38% at 50% 108%, rgba(245, 158, 11, 0.2) 0%, rgba(245, 158, 11, 0) 100%);
+}
 @media (prefers-reduced-motion: no-preference) {
   .hero-twinkle {
     animation: hero-twinkle 5s ease-in-out infinite;
