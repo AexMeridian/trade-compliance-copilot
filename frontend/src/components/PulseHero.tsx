@@ -4,14 +4,15 @@ import { HeroBackdrop } from './HeroBackdrop';
 import type { NewsItem, PulseAction, PulseMarkets, PulseSummary } from '../types/pulse';
 import { PulseCountryCard } from './PulseCountryCard';
 import { COUNTRY_LABELS } from '../lib/pulseCountries';
-import { friendlyDate } from '../lib/pulsePlain';
+import { PulseDelta } from './PulseDelta';
+import { friendlyDate, plainSummary } from '../lib/pulsePlain';
 // Loaded on its own so the map library and outlines don't slow the first paint.
 const PulseGlobe = lazy(() => import('./PulseGlobe').then((m) => ({ default: m.PulseGlobe })));
 
 const GlobePlaceholder = () => <div className="mx-auto aspect-square w-full max-w-[760px] rounded-full border border-hero-border" aria-hidden="true" />;
 
-// The globe is the hero: large and centered, with a small headline and a slim row of figures above it and the news set quietly in the
-// corners, so nothing competes with it. Below the xl breakpoint (and on phones) the news drops under the globe instead of overlapping it.
+// A balanced centered stage: headline and figures on top, then three columns on wide screens (the top story, the globe, the latest notices),
+// with the country chips under the globe. Below the xl breakpoint the columns stack: globe, chips, then the notices.
 // The "graphite" look (index.css .stage-graphite, PulseGlobe look="graphite") is the front page's own; other globes keep theirs.
 export function PulseHero({
   summary,
@@ -46,150 +47,175 @@ export function PulseHero({
 }) {
   // The globe (map library, outlines and its draw loop) starts after the first paint, so the headline and numbers are what the browser paints first.
   const globeReady = useAfterPaint();
-  // Choosing a country (from the globe, a chip or the list) opens its panel; bring it into view, since the chips sit below the globe.
-  const cardRef = useRef<HTMLDivElement>(null);
+  // Choosing a country (from the globe, a chip or the list) opens its panel in the right-hand column; bring it into view.
+  const sideRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!activeCountry) return;
     const calm = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    cardRef.current?.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    sideRef.current?.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
   }, [activeCountry]);
   const breakdown = summary?.countryBreakdown ?? [];
   const top = breakdown.slice(0, 6);
   const others = Object.keys(COUNTRY_LABELS)
     .filter((c) => !top.some((t) => t.country === c))
     .sort((a, b) => COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b]));
-  // Official notices only (general news lives under Headlines), the lead first, then the two newest others.
+  // Official notices only (general news lives under Headlines): the two newest after the lead, so both side panels are about the same height.
   const latest = recent
     .filter((a) => a.document_number !== lead?.document_number)
     .sort((x, y) => y.publication_date.localeCompare(x.publication_date))
     .slice(0, 2);
-  const figures = summary
-    ? [
-        { n: summary.last30, label: 'new notices in 30 days' },
-        { n: breakdown.length, label: 'countries named' },
-        { n: summary.openForComment, label: 'open for comment' },
-        { n: activeMeasures ?? '…', label: 'measures in force' },
-      ]
-    : [];
   const chip = (active: boolean) =>
     `rounded-full border px-3 py-1 text-[13px] font-semibold ${
       active ? 'border-hero-btn-bg bg-hero-btn-bg text-hero-btn-text' : 'border-hero-border text-hero-ink hover:border-hero-border-strong hover:bg-hero-card-bg'
     }`;
-  const noticeCard = 'block border border-white/15 bg-black/35 p-3 text-left text-hero-ink no-underline backdrop-blur-sm hover:border-white/40';
+  const panel = 'border border-white/[0.13] bg-white/[0.04] text-left backdrop-blur-sm';
 
   return (
     <section className="stage stage-graphite relative isolate overflow-x-clip bg-hero-bg text-hero-ink">
       <HeroBackdrop />
-      <div className="relative mx-auto max-w-[1500px] px-4 pb-10 pt-5 sm:pt-7">
-        <header className="relative z-10 text-center">
-          <h1 className="display text-xl font-medium leading-tight text-hero-ink/90 sm:text-2xl">New U.S. trade notices, mapped</h1>
-          <p className="mx-auto mt-1 max-w-xl text-[12px] leading-snug text-hero-ink-faint sm:text-[13px]">
+      <div className="mx-auto max-w-[1280px] px-4 pb-12 pt-7 sm:pt-9">
+        <header className="text-center">
+          <h1 className="display text-[30px] leading-[1.08] sm:text-4xl lg:text-[42px]">New U.S. trade notices, mapped</h1>
+          <p className="mx-auto mt-2 max-w-2xl text-[14px] leading-relaxed text-hero-ink-muted sm:text-base">
             Every country named in new U.S. government notices on tariffs, sanctions or export limits.
           </p>
-          {summary ? (
-            <dl className="mx-auto mt-3 flex max-w-xl justify-center divide-x divide-hero-divider">
-              {figures.map((f) => (
-                <div key={f.label} className="flex min-w-0 flex-1 flex-col-reverse px-2 text-center">
-                  <dt className="mt-1 text-[10.5px] leading-tight text-hero-ink-faint sm:text-[11.5px]">{f.label}</dt>
-                  <dd className="text-lg font-semibold tabular-nums leading-none text-hero-ink/90 sm:text-xl">{f.n}</dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <div className="mt-3 min-h-[40px]" aria-hidden="true" />
-          )}
         </header>
 
-        <div className="relative mx-auto mt-1 w-full max-w-[760px] xl:max-w-[min(1000px,calc((100svh_-_112px)*1.3))]">
-          {summary && globeReady ? (
-            <Suspense fallback={<GlobePlaceholder />}>
-              <PulseGlobe breakdown={breakdown} activeCountry={activeCountry} onSelect={onCountry} look="graphite" />
-            </Suspense>
-          ) : (
-            <GlobePlaceholder />
-          )}
-        </div>
-
-        {summary && (
-          <>
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-              <button type="button" onClick={() => onCountry('US')} aria-pressed={activeCountry === 'US'} className={chip(activeCountry === 'US')}>
-                United States
-              </button>
-              {top.map((b) => (
-                <button key={b.country} type="button" onClick={() => onCountry(b.country)} aria-pressed={activeCountry === b.country} className={chip(activeCountry === b.country)}>
-                  {COUNTRY_LABELS[b.country] ?? b.country} <span className="tabular-nums opacity-70">{b.count}</span>
-                </button>
-              ))}
-              <select
-                aria-label="Choose another country"
-                value=""
-                onChange={(e) => e.target.value && onCountry(e.target.value)}
-                className="border border-hero-border bg-hero-bg px-2 py-1 text-[13px] font-semibold text-hero-ink"
-              >
-                <option value="">More countries…</option>
-                {others.map((c) => (
-                  <option key={c} value={c}>
-                    {COUNTRY_LABELS[c]}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            {activeCountry && (
-              <div ref={cardRef} className="mt-4 scroll-mt-28 text-left xl:absolute xl:right-4 xl:top-28 xl:z-30 xl:mt-0 xl:max-h-[70svh] xl:w-[380px] xl:overflow-y-auto">
-                <PulseCountryCard
-                  code={activeCountry}
-                  count={breakdown.find((b) => b.country === activeCountry)?.count ?? 0}
-                  rank={(() => {
-                    const i = breakdown.findIndex((b) => b.country === activeCountry);
-                    return i >= 0 ? i + 1 : null;
-                  })()}
-                  summary={summary}
-                  markets={markets}
-                  actions={recent}
-                  news={news}
-                  onSeeAll={onSeeAll}
-                  onClose={onClearCountry}
-                />
-              </div>
+        <div className="mt-5 grid grid-cols-1 gap-x-8 gap-y-4 md:grid-cols-2 xl:grid-cols-[320px_minmax(0,1fr)_320px] xl:items-center">
+          <div className="relative mx-auto w-full max-w-[600px] md:col-span-2 xl:col-span-1 xl:col-start-2 xl:row-start-1 xl:max-w-[min(640px,calc(100svh_-_250px))]">
+            {summary && globeReady ? (
+              <Suspense fallback={<GlobePlaceholder />}>
+                <PulseGlobe breakdown={breakdown} activeCountry={activeCountry} onSelect={onCountry} look="graphite" />
+              </Suspense>
+            ) : (
+              <GlobePlaceholder />
             )}
+          </div>
 
-            <aside aria-label="Top story and latest notices" className={`mt-6 grid gap-3 md:grid-cols-3 xl:mt-0 xl:block ${activeCountry ? 'xl:hidden' : ''}`}>
+          {summary && (
+            <>
+              <div className="flex flex-wrap items-center justify-center gap-2 md:col-span-2 xl:col-span-1 xl:col-start-2 xl:row-start-2">
+                <button type="button" onClick={() => onCountry('US')} aria-pressed={activeCountry === 'US'} className={chip(activeCountry === 'US')}>
+                  United States
+                </button>
+                {top.map((b) => (
+                  <button key={b.country} type="button" onClick={() => onCountry(b.country)} aria-pressed={activeCountry === b.country} className={chip(activeCountry === b.country)}>
+                    {COUNTRY_LABELS[b.country] ?? b.country} <span className="tabular-nums opacity-70">{b.count}</span>
+                  </button>
+                ))}
+                <select
+                  aria-label="Choose another country"
+                  value=""
+                  onChange={(e) => e.target.value && onCountry(e.target.value)}
+                  className="border border-hero-border bg-hero-bg px-2 py-1 text-[13px] font-semibold text-hero-ink"
+                >
+                  <option value="">More countries…</option>
+                  {others.map((c) => (
+                    <option key={c} value={c}>
+                      {COUNTRY_LABELS[c]}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
               {lead && (
-                <a href={lead.html_url} target="_blank" rel="noreferrer" className={`${noticeCard} xl:absolute xl:left-4 xl:top-[40%] xl:w-[290px]`}>
-                  <p className="text-[11.5px] font-semibold text-hero-ink-faint">Top U.S. trade action</p>
-                  <p className="mt-1 line-clamp-3 font-serif text-[15px] font-semibold leading-snug">{lead.title}</p>
-                  <p className="mt-1.5 text-[11.5px] tabular-nums text-hero-ink-faint">
+                <a
+                  href={lead.html_url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`${panel} flex flex-col border-t-2 border-t-[#e6c777] p-5 text-hero-ink no-underline xl:min-h-[270px] hover:border-white/30 hover:border-t-[#e6c777] xl:col-start-1 xl:row-start-1 xl:self-center`}
+                >
+                  <p className="text-[12px] font-semibold text-hero-ink-muted">Top U.S. trade action</p>
+                  <p className="mt-2 font-serif text-[21px] font-semibold leading-snug">{lead.title}</p>
+                  <p className="mt-3 text-[13px] leading-relaxed text-hero-ink-muted">{plainSummary(lead)}</p>
+                  <p className="mt-auto pt-3 text-[12px] tabular-nums text-hero-ink-faint">
                     {lead.agency} · {friendlyDate(lead.publication_date)}
                   </p>
                 </a>
               )}
-              {latest.length > 0 && (
-                <div className="grid gap-3 md:col-span-2 md:grid-cols-2 xl:absolute xl:right-4 xl:top-[40%] xl:flex xl:w-[290px] xl:flex-col">
-                  {latest.map((a) => (
-                    <a key={a.document_number} href={a.html_url} target="_blank" rel="noreferrer" className={noticeCard}>
-                      <p className="text-[11.5px] font-semibold text-hero-ink-faint">Latest notice</p>
-                      <p className="mt-1 line-clamp-3 font-serif text-[15px] font-semibold leading-snug">{a.title}</p>
-                      <p className="mt-1.5 text-[11.5px] tabular-nums text-hero-ink-faint">
-                        {a.agency} · {friendlyDate(a.publication_date)}
-                      </p>
-                    </a>
-                  ))}
-                </div>
-              )}
-            </aside>
 
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[12px] text-hero-ink-faint">
-              <span>{updatedText}</span>
-              <button type="button" onClick={onRefresh} disabled={syncing} className="underline hover:text-hero-ink disabled:opacity-60">
-                {syncing ? 'Checking…' : 'Check for updates'}
-              </button>
-              <button type="button" onClick={onExplore} className="btn-hero">
-                Explore U.S. policy
-              </button>
-            </div>
-          </>
+              <div ref={sideRef} className="scroll-mt-28 xl:col-start-3 xl:row-start-1 xl:self-center">
+                {activeCountry ? (
+                  <div className="xl:max-h-[70svh] xl:overflow-y-auto">
+                    <PulseCountryCard
+                      code={activeCountry}
+                      count={breakdown.find((b) => b.country === activeCountry)?.count ?? 0}
+                      rank={(() => {
+                        const i = breakdown.findIndex((b) => b.country === activeCountry);
+                        return i >= 0 ? i + 1 : null;
+                      })()}
+                      summary={summary}
+                      markets={markets}
+                      actions={recent}
+                      news={news}
+                      onSeeAll={onSeeAll}
+                      onClose={onClearCountry}
+                    />
+                  </div>
+                ) : (
+                  latest.length > 0 && (
+                    <section aria-label="Latest official notices" className={`${panel} p-5 xl:min-h-[270px]`}>
+                      <div className="flex items-baseline justify-between gap-3">
+                        <h2 className="font-sans text-[12px] font-semibold tracking-normal text-hero-ink-muted">Latest official notices</h2>
+                        <button type="button" onClick={onSeeAll} className="text-[12px] text-hero-ink-faint underline hover:text-hero-ink">
+                          All U.S. policy
+                        </button>
+                      </div>
+                      <ul className="mt-2 divide-y divide-white/[0.1]">
+                        {latest.map((a) => (
+                          <li key={a.document_number} className="py-3 first:pt-2 last:pb-0">
+                            <a href={a.html_url} target="_blank" rel="noreferrer" className="block font-serif text-[15px] leading-snug text-hero-ink no-underline hover:underline">
+                              <span className="line-clamp-3">{a.title}</span>
+                            </a>
+                            <p className="mt-1 text-[12px] tabular-nums text-hero-ink-faint">
+                              {a.agency} · {friendlyDate(a.publication_date)}
+                            </p>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  )
+                )}
+              </div>
+            </>
+          )}
+        </div>
+
+        {summary ? (
+          <dl className="mx-auto mt-8 grid max-w-3xl grid-cols-2 border-y border-white/[0.13] sm:grid-cols-4">
+            {[
+              { n: summary.last30, label: 'new notices in 30 days', delta: summary.trendPct },
+              { n: breakdown.length, label: 'countries named', delta: null },
+              { n: summary.openForComment, label: 'open for comment', delta: null },
+              { n: activeMeasures ?? '…', label: 'measures in force', delta: null },
+            ].map((f, i) => (
+              <div key={f.label} className={`flex flex-col-reverse px-3 py-3 text-center ${i > 0 ? 'sm:border-l sm:border-white/[0.13]' : ''} ${i === 2 ? 'border-t border-white/[0.13] sm:border-t-0' : ''} ${i === 3 ? 'border-t border-white/[0.13] sm:border-t-0' : ''} ${i === 1 || i === 3 ? 'border-l border-white/[0.13]' : ''}`}>
+                <dt className="mt-1 text-[12px] leading-tight text-hero-ink-muted">{f.label}</dt>
+                <dd className="display text-[28px] leading-none tabular-nums sm:text-[32px]">
+                  {f.n}
+                  {f.delta !== null && f.delta !== undefined && (
+                    <span className="ml-2 align-middle font-sans text-[12px] tracking-normal">
+                      <PulseDelta change={f.delta} text={`${Math.abs(f.delta)}%`} className="font-semibold" />
+                    </span>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        ) : (
+          <div className="mt-8 min-h-[70px]" aria-hidden="true" />
+        )}
+
+        {summary && (
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[12px] text-hero-ink-faint">
+            <span>{updatedText}</span>
+            <button type="button" onClick={onRefresh} disabled={syncing} className="underline hover:text-hero-ink disabled:opacity-60">
+              {syncing ? 'Checking…' : 'Check for updates'}
+            </button>
+            <button type="button" onClick={onExplore} className="btn-hero">
+              Explore U.S. policy
+            </button>
+          </div>
         )}
       </div>
     </section>

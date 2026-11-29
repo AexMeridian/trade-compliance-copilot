@@ -99,22 +99,22 @@ const PALETTES: Record<Theme, GlobePalette> = {
   },
 };
 
-// "graphite": the front-page hero's own look. A neutral graphite sea, countries named in notices on an amber ramp (dim to bright by count),
-// the United States in teal and the selected country in sky blue, so the globe carries color without leaning on one hue. Opt-in per globe
-// (the `look` prop); every other globe keeps the default palette above.
+// "graphite": the front-page hero's own look. A cool graphite sea, countries named in notices on a teal scale (dim to bright by count), quiet
+// countries in slate, and champagne gold (the site's brand accent) for the focus country: the United States, or whichever country is selected.
+// Opt-in per globe (the `look` prop); every other globe keeps the default palette above.
 const GRAPHITE: GlobePalette = {
-  ocean: '#14161b',
-  rim: 'rgba(255,255,255,0.55)',
-  graticule: 'rgba(255,255,255,0.1)',
-  outline: 'rgba(255,255,255,0.22)',
-  hoverFill: 'rgba(56,189,248,0.2)',
+  ocean: '#10141b',
+  rim: 'rgba(255,255,255,0.5)',
+  graticule: 'rgba(255,255,255,0.09)',
+  outline: 'rgba(255,255,255,0.2)',
+  hoverFill: 'rgba(230,199,119,0.22)',
   hoverStroke: 'rgba(255,255,255,0.9)',
-  ramp: ['#b45309', '#f59e0b', '#fcd34d', '#fff7d6'],
-  quiet: '#6f7b8f',
-  home: '#2dd4bf',
+  ramp: ['#0f766e', '#14b8a6', '#5eead4', '#c9fff4'],
+  quiet: '#66728a',
+  home: '#e6c777',
   hovered: '#ffffff',
 };
-const SELECTED_GRAPHITE = '#38bdf8';
+const SELECTED_GRAPHITE = '#e6c777';
 
 // A <canvas> cannot read a CSS variable: assigning 'var(--color-hue-green)' to fillStyle is
 // silently ignored and the previous colour is reused. The alliance globe colours countries
@@ -464,9 +464,9 @@ export function PulseGlobe({
     } else if (theme === 'dark') {
       // A deep navy sea on every globe (home included), a touch lighter toward the upper left, so the sphere belongs to the navy page behind it.
       const sea = ctx.createRadialGradient(size / 2 - r * 0.35, size / 2 - r * 0.4, r * 0.05, size / 2, size / 2, r * 1.02);
-      sea.addColorStop(0, look === 'graphite' ? '#2a2d35' : '#16284f');
-      sea.addColorStop(0.6, look === 'graphite' ? '#17191f' : '#0c1936');
-      sea.addColorStop(1, look === 'graphite' ? '#0b0c0f' : '#070e22');
+      sea.addColorStop(0, look === 'graphite' ? '#1f2735' : '#16284f');
+      sea.addColorStop(0.6, look === 'graphite' ? '#121823' : '#0c1936');
+      sea.addColorStop(1, look === 'graphite' ? '#0a0d13' : '#070e22');
       ctx.fillStyle = sea;
     } else {
       ctx.fillStyle = palette.ocean;
@@ -544,7 +544,7 @@ export function PulseGlobe({
     if (hoverIdRef.current !== null && !activeIds.includes(hoverIdRef.current)) {
       washIds([hoverIdRef.current], palette.hoverFill, palette.hoverStroke, 1.4);
     }
-    washIds(activeIds, look === 'graphite' ? 'rgba(56,189,248,0.22)' : 'rgba(251,146,60,0.2)', selectedColor, 1.8);
+    washIds(activeIds, look === 'graphite' ? 'rgba(230,199,119,0.24)' : 'rgba(251,146,60,0.2)', selectedColor, 1.8);
 
     // Halftone dots, one pass per colour. A dot is on the near side when it
     // points the same way as the centre of the view.
