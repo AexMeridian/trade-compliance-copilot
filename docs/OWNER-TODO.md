@@ -44,7 +44,7 @@ Verified 2026-11-23 from the live site: the deploy of f760e08 is live and its mi
 
 23. **Export "no license required":** with the full control list, an export case with no ECCN match can reach "NLR" with a Part 744 and embargo caveat (never a bare "clear"; the verdict stays "review required"). To be stricter, tell Claude to change `decideCore` in `src/lib/exportLicense.ts`.
 24. **Monthly calculator budget:** default $30 (`MONTHLY_BUDGET_USD`). Tell Claude the number you want. Optional: set `REMINDER_DATES` (for example `anthropic key:2027-01-15,cloudflare token:2027-03-01`) so key and token expiries appear in the Monday summary.
-25. **Look and navigation:** Soft Power's accent is champagne gold, not teal (to change, edit the two `--color-soft` lines in `frontend/src/theme-midnight.css`); mobile navigation is a bottom tab bar (say if you prefer a scrollable top nav). Run a real Lighthouse mobile pass on the deployed site to confirm the speed work (not measured after the changes).
+25. **Look and navigation:** Soft Power's accent is champagne gold, not teal (to change, edit the two `--color-soft` lines in `frontend/src/theme-graphite.css`); mobile navigation is a bottom tab bar (say if you prefer a scrollable top nav). Run a real Lighthouse mobile pass on the deployed site to confirm the speed work (not measured after the changes).
 26. **10-digit statistical suffix:** whether to extend the duty stack to it, which would remove most of the forced review on China lines with exclusions.
 
 **E. Tell Claude when you are ready (these cost money or need a fresh, narrow session)**
@@ -117,7 +117,7 @@ Nothing else needs a key today: Treasury, Federal Register, eCFR, World Bank, UN
 
 - Monthly calculator budget: default is $30 (`MONTHLY_BUDGET_USD` in the Worker variables). Tell Claude the number you want.
 - Key and token expiry reminders: set `REMINDER_DATES` to e.g. `anthropic key:2027-01-15,cloudflare token:2027-03-01` to have them listed in the Monday summary.
-- Look: Soft Power's accent is now champagne gold instead of teal (to match the navy and champagne theme). If you prefer teal back, change only the two `--color-soft` lines in `frontend/src/theme-midnight.css`.
+- Look: Soft Power's accent is now champagne gold instead of teal (to match the navy and champagne theme). If you prefer teal back, change only the two `--color-soft` lines in `frontend/src/theme-graphite.css`.
 - Mobile navigation: a bottom tab bar (Wire, Hard Power, Soft Power, Calculator, About). Say if you would rather have a scrollable top nav.
 - Run a real Lighthouse mobile pass on the deployed site to confirm the performance work (it was not measured after the changes).
 

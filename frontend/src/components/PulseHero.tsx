@@ -13,7 +13,7 @@ const GlobePlaceholder = () => <div className="mx-auto aspect-square w-full max-
 
 // A balanced centered stage: headline and figures on top, then three columns on wide screens (the top story, the globe, the latest notices),
 // with the country chips under the globe. Below the xl breakpoint the columns stack: globe, chips, then the notices.
-// The "graphite" look (index.css .stage-graphite, PulseGlobe look="graphite") is the front page's own; other globes keep theirs.
+// The graphite and champagne look is the whole site's (theme-graphite.css, the PulseGlobe palette); nothing here is specific to the front page.
 export function PulseHero({
   summary,
   markets,
@@ -65,13 +65,13 @@ export function PulseHero({
     .sort((x, y) => y.publication_date.localeCompare(x.publication_date))
     .slice(0, 2);
   const chip = (active: boolean) =>
-    `rounded-full border px-3 py-1 text-[13px] font-semibold ${
+    `border px-3 py-1.5 text-[13px] font-semibold ${
       active ? 'border-hero-btn-bg bg-hero-btn-bg text-hero-btn-text' : 'border-hero-border text-hero-ink hover:border-hero-border-strong hover:bg-hero-card-bg'
     }`;
   const panel = 'border border-white/[0.13] bg-white/[0.04] text-left backdrop-blur-sm';
 
   return (
-    <section className="stage stage-graphite relative isolate overflow-x-clip bg-hero-bg text-hero-ink">
+    <section className="stage relative isolate overflow-x-clip bg-hero-bg text-hero-ink">
       <HeroBackdrop />
       <div className="mx-auto max-w-[1280px] px-4 pb-12 pt-7 sm:pt-9">
         <header className="text-center">
@@ -85,7 +85,7 @@ export function PulseHero({
           <div className="relative mx-auto w-full max-w-[600px] md:col-span-2 xl:col-span-1 xl:col-start-2 xl:row-start-1 xl:max-w-[min(640px,calc(100svh_-_250px))]">
             {summary && globeReady ? (
               <Suspense fallback={<GlobePlaceholder />}>
-                <PulseGlobe breakdown={breakdown} activeCountry={activeCountry} onSelect={onCountry} look="graphite" />
+                <PulseGlobe breakdown={breakdown} activeCountry={activeCountry} onSelect={onCountry} />
               </Suspense>
             ) : (
               <GlobePlaceholder />

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { geoBounds, geoCentroid, geoContains, geoGraticule10, geoInterpolate, geoOrthographic, geoPath } from 'd3-geo';
+import { geoBounds, geoCentroid, geoContains, geoGraticule, geoInterpolate, geoOrthographic, geoPath } from 'd3-geo';
 import type { Feature, FeatureCollection, Geometry, Position } from 'geojson';
 import { COUNTRY_LABELS } from '../lib/pulseCountries';
 import { WORLD_CODE_TO_ID, WORLD_ID_TO_CODE } from '../lib/worldCountries';
@@ -49,10 +49,10 @@ const idsForCode = (code: string): number[] => {
 // Drawn on a <canvas>, so none of this can be a CSS custom property --
 // PulseGlobe listens for THEME_CHANGE_EVENT (lib/theme.ts) and keeps its own
 // palette in sync instead of relying on the cascade. SELECTED stays one
-// color in both themes (orange reads fine against either hero background);
+// color in both themes;
 // everything else needs a real second value now that the hero itself can be
 // light, not just dark (see index.css's --color-hero-* comment).
-const SELECTED = '#fb923c';
+const SELECTED = '#e6c777'; // champagne, the site's brand accent: the United States, or the selected country
 interface GlobePalette {
   ocean: string;
   rim: string;
@@ -70,15 +70,16 @@ interface GlobePalette {
 }
 const PALETTES: Record<Theme, GlobePalette> = {
   dark: {
-    ocean: '#000000',
-    rim: '#ffffff',
-    graticule: 'rgba(255,255,255,0.16)',
-    outline: 'rgba(255,255,255,0.28)',
-    hoverFill: 'rgba(255,255,255,0.16)',
+    ocean: '#10141b',
+    rim: 'rgba(255,255,255,0.5)',
+    graticule: 'rgba(255,255,255,0.09)',
+    outline: 'rgba(255,255,255,0.2)',
+    hoverFill: 'rgba(230,199,119,0.22)',
     hoverStroke: 'rgba(255,255,255,0.9)',
-    ramp: ['#0e7490', '#06b6d4', '#67e8f9', '#ecfeff'],
-    quiet: '#8a8a94',
-    home: '#fbbf24',
+    // The site's one data scale (graphite look, see docs/DESIGN-TOKENS.md): teal, dim to bright by count. Quiet countries are slate.
+    ramp: ['#0f766e', '#14b8a6', '#5eead4', '#c9fff4'],
+    quiet: '#66728a',
+    home: '#e6c777',
     hovered: '#ffffff',
   },
   light: {
@@ -99,22 +100,6 @@ const PALETTES: Record<Theme, GlobePalette> = {
   },
 };
 
-// "graphite": the front-page hero's own look. A cool graphite sea, countries named in notices on a teal scale (dim to bright by count), quiet
-// countries in slate, and champagne gold (the site's brand accent) for the focus country: the United States, or whichever country is selected.
-// Opt-in per globe (the `look` prop); every other globe keeps the default palette above.
-const GRAPHITE: GlobePalette = {
-  ocean: '#10141b',
-  rim: 'rgba(255,255,255,0.5)',
-  graticule: 'rgba(255,255,255,0.09)',
-  outline: 'rgba(255,255,255,0.2)',
-  hoverFill: 'rgba(230,199,119,0.22)',
-  hoverStroke: 'rgba(255,255,255,0.9)',
-  ramp: ['#0f766e', '#14b8a6', '#5eead4', '#c9fff4'],
-  quiet: '#66728a',
-  home: '#e6c777',
-  hovered: '#ffffff',
-};
-const SELECTED_GRAPHITE = '#e6c777';
 
 // A <canvas> cannot read a CSS variable: assigning 'var(--color-hue-green)' to fillStyle is
 // silently ignored and the previous colour is reused. The alliance globe colours countries
@@ -298,7 +283,6 @@ export function PulseGlobe({
   ariaLabel,
   plain = false,
   hint,
-  look = 'default',
 }: {
   breakdown: { country: string; count: number }[];
   activeCountry: string | null;
@@ -315,8 +299,6 @@ export function PulseGlobe({
   // Optional: replace the "Fewer ... actions" count key with a different legend.
   legend?: { swatch: string; label: string }[];
   ariaLabel?: string;
-  // The color look: 'graphite' is the front-page hero's (amber on graphite); 'default' is every other globe's.
-  look?: 'default' | 'graphite';
   // Optional: a map of something other than U.S. notices. No live notice feed is fetched and no trade-flow arcs are drawn.
   plain?: boolean;
   // Optional: replace the instruction line under the globe (the default talks about notice counts).
@@ -330,8 +312,8 @@ export function PulseGlobe({
   const [hoverId, setHoverId] = useState<number | null>(null);
   // The globe always sits on the dark "stage" (see .stage in index.css), in either site theme.
   const theme: Theme = 'dark';
-  const palette0 = look === 'graphite' ? GRAPHITE : PALETTES[theme];
-  const selectedColor = look === 'graphite' ? SELECTED_GRAPHITE : SELECTED;
+  const palette0 = PALETTES[theme];
+  const selectedColor = SELECTED;
 
   const rotation = useRef<[number, number]>([-95, -22]);
   const pointerRef = useRef<{ x: number; y: number } | null>(null); // where the cursor is, while it is over the globe
@@ -372,7 +354,18 @@ export function PulseGlobe({
   }, []);
 
   const projection = useMemo(() => geoOrthographic().clipAngle(90), []);
-  const graticuleRings = useMemo(() => geoGraticule10().coordinates.map(toUnitVectors), []);
+  // The grid is projected by hand (strokeRings), which joins sample points with straight segments, so every line is sampled every 5 degrees (enough to look smooth, cheaper to draw than 2.5).
+  // (geoGraticule10 has only three points per meridian: it relies on d3's own path to curve them, so here the meridians came out as short
+  // straight chords in the north and were missing in the south.)
+  const graticuleRings = useMemo(
+    () =>
+      geoGraticule()
+        .step([10, 10])
+        .precision(5)
+        .lines()
+        .map((l) => toUnitVectors(l.coordinates)),
+    []
+  );
 
   // Every country's centroid, computed once per world load -- feeds the
   // trade-flow arcs below without re-walking geometry every frame.
@@ -462,11 +455,11 @@ export function PulseGlobe({
       lit.addColorStop(1, '#c6d0dd');
       ctx.fillStyle = lit;
     } else if (theme === 'dark') {
-      // A deep navy sea on every globe (home included), a touch lighter toward the upper left, so the sphere belongs to the navy page behind it.
+      // A graphite sea on every globe, a touch lighter toward the upper left, so the sphere belongs to the graphite page behind it.
       const sea = ctx.createRadialGradient(size / 2 - r * 0.35, size / 2 - r * 0.4, r * 0.05, size / 2, size / 2, r * 1.02);
-      sea.addColorStop(0, look === 'graphite' ? '#1f2735' : '#16284f');
-      sea.addColorStop(0.6, look === 'graphite' ? '#121823' : '#0c1936');
-      sea.addColorStop(1, look === 'graphite' ? '#0a0d13' : '#070e22');
+      sea.addColorStop(0, '#1f2735');
+      sea.addColorStop(0.6, '#121823');
+      sea.addColorStop(1, '#0a0d13');
       ctx.fillStyle = sea;
     } else {
       ctx.fillStyle = palette.ocean;
@@ -544,7 +537,7 @@ export function PulseGlobe({
     if (hoverIdRef.current !== null && !activeIds.includes(hoverIdRef.current)) {
       washIds([hoverIdRef.current], palette.hoverFill, palette.hoverStroke, 1.4);
     }
-    washIds(activeIds, look === 'graphite' ? 'rgba(230,199,119,0.24)' : 'rgba(251,146,60,0.2)', selectedColor, 1.8);
+    washIds(activeIds, 'rgba(230,199,119,0.24)', selectedColor, 1.8);
 
     // Halftone dots, one pass per colour. A dot is on the near side when it
     // points the same way as the centre of the view.
@@ -679,7 +672,7 @@ export function PulseGlobe({
         ctx.globalAlpha = 1;
       }
     }
-  }, [world, size, projection, graticuleRings, hittable, activeCountry, colorFor, theme, activeArcs, plain, palette0, selectedColor, look]);
+  }, [world, size, projection, graticuleRings, hittable, activeCountry, colorFor, theme, activeArcs, plain, palette0, selectedColor]);
 
   // Redraw whenever the data, size or selection changes.
   useEffect(() => draw(), [draw]);

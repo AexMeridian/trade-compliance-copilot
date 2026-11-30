@@ -7,10 +7,11 @@ import { Sparkline } from '../Sparkline';
 
 /** One color per Dashboard section, set as --dash-hue so panels, bars and trend lines pick it up. */
 export const SECTION_HUE: Record<string, string> = {
-  economy: 'var(--color-hue-blue)',
-  trade: 'var(--color-hue-orange)',
-  power: 'var(--color-hue-violet)',
-  world: 'var(--color-hue-green)',
+  // Four muted hues from the site's graphite, teal and champagne family (docs/DESIGN-TOKENS.md), so the Dashboard reads as the same site.
+  economy: '#0f9d8f',
+  trade: '#c29a3a',
+  power: '#5b7aa6',
+  world: '#6aa384',
 };
 export const hueStyle = (section: string) => ({ '--dash-hue': SECTION_HUE[section] ?? 'var(--color-accent)' }) as React.CSSProperties;
 
