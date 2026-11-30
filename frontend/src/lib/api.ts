@@ -13,6 +13,22 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return res.json() as Promise<T>;
 }
 
+// Reference data that changes at most daily (sources, scores, survey tables) is fetched once per page load and shared by every
+// component that asks for it for the next few minutes; concurrent callers share one in-flight request. A failure is never kept,
+// so the next caller retries. Keeps the same table from being read again each time the visitor moves between tabs.
+const sharedGets = new Map<string, { at: number; p: Promise<unknown> }>();
+const SHARED_TTL_MS = 5 * 60_000;
+function sharedGet<T>(path: string): Promise<T> {
+  const hit = sharedGets.get(path);
+  if (hit && Date.now() - hit.at < SHARED_TTL_MS) return hit.p as Promise<T>;
+  const p = request<T>(path);
+  sharedGets.set(path, { at: Date.now(), p });
+  p.catch(() => {
+    if (sharedGets.get(path)?.p === p) sharedGets.delete(path);
+  });
+  return p;
+}
+
 // The secret that lets the browser which created a case delete it early is kept only here, in
 // this browser's local storage; the server stores just a hash of it.
 const tokenKey = (id: string) => `caseToken:${id}`;
@@ -196,11 +212,11 @@ export interface ExportChartCoverageRow {
 }
 
 export function getPulseExportControlChart() {
-  return request<{ rows: ExportChartRow[]; coverage: ExportChartCoverageRow[] }>('/pulse/export-control-chart');
+  return sharedGet<{ rows: ExportChartRow[]; coverage: ExportChartCoverageRow[] }>('/pulse/export-control-chart');
 }
 
 export function getPulseCoferHistory() {
-  return request<{ points: [string, number][]; eur?: [string, number][]; cny?: [string, number][] }>('/pulse/cofer');
+  return sharedGet<{ points: [string, number][]; eur?: [string, number][]; cny?: [string, number][] }>('/pulse/cofer');
 }
 
 export interface NatoDefenseCountry {
@@ -211,7 +227,7 @@ export interface NatoDefenseCountry {
 }
 
 export function getNatoDefenseSpending() {
-  return request<{ countries: Record<string, NatoDefenseCountry> }>('/pulse/nato-defense');
+  return sharedGet<{ countries: Record<string, NatoDefenseCountry> }>('/pulse/nato-defense');
 }
 
 export interface DataStatus {
@@ -219,7 +235,7 @@ export interface DataStatus {
   sources: { source: string; lastSuccess: string | null; lastError: string | null }[];
 }
 export function getDataStatus() {
-  return request<DataStatus>('/pulse/data-status');
+  return sharedGet<DataStatus>('/pulse/data-status');
 }
 
 export interface DataStats {
@@ -227,7 +243,7 @@ export interface DataStats {
   counts: Record<string, number | null>;
 }
 export function getDataStats() {
-  return request<DataStats>('/pulse/stats');
+  return sharedGet<DataStats>('/pulse/stats');
 }
 
 export interface SanctionCounts {
@@ -241,7 +257,7 @@ export interface SanctionCounts {
 }
 
 export function getSanctionCounts() {
-  return request<SanctionCounts>('/pulse/sanction-counts');
+  return sharedGet<SanctionCounts>('/pulse/sanction-counts');
 }
 
 export type PowerUnit = 'usd' | 'usd_per_person' | 'pct' | 'count' | 'index' | 'distance' | 'per_1000' | 'points';
@@ -280,7 +296,7 @@ export interface PowerResponse {
 }
 
 export function getPower(countries: string[]) {
-  return request<PowerResponse>(`/pulse/power?countries=${encodeURIComponent(countries.join(','))}`);
+  return sharedGet<PowerResponse>(`/pulse/power?countries=${encodeURIComponent(countries.join(','))}`);
 }
 
 export interface OpinionSurvey {
@@ -346,7 +362,7 @@ export interface OpinionResponse {
 }
 
 export function getOpinion() {
-  return request<OpinionResponse>('/pulse/opinion');
+  return sharedGet<OpinionResponse>('/pulse/opinion');
 }
 
 export interface TiesResponse {
@@ -356,7 +372,7 @@ export interface TiesResponse {
 }
 
 export function getTies() {
-  return request<TiesResponse>('/pulse/ties');
+  return sharedGet<TiesResponse>('/pulse/ties');
 }
 
 export interface UnAlignment {
@@ -367,14 +383,7 @@ export interface UnAlignment {
 }
 
 export function getUnAlignment() {
-  return request<UnAlignment>('/pulse/un-alignment');
-}
-
-export function syncPulse() {
-  // request() already throws with the server's `error` message on a non-2xx
-  // response (429 cooldown, 502 Federal Register failure) -- a resolved call
-  // always means the sync actually ran.
-  return request<{ ok: true; rows: number }>('/pulse/sync', { method: 'POST' });
+  return sharedGet<UnAlignment>('/pulse/un-alignment');
 }
 
 export function getPulseMarkets(days?: number) {
@@ -397,7 +406,7 @@ export interface PulseCoverage {
 }
 
 export function getPulseCoverage() {
-  return request<PulseCoverage>('/pulse/coverage');
+  return sharedGet<PulseCoverage>('/pulse/coverage');
 }
 
 export interface PulseSnapshot<TData = unknown, TParams = unknown> {
@@ -460,7 +469,7 @@ export interface TicHolders {
 }
 
 export function getTicHolders() {
-  return request<TicHolders>('/pulse/tic');
+  return sharedGet<TicHolders>('/pulse/tic');
 }
 
 export interface RecentListings {
@@ -599,9 +608,6 @@ export interface CensusCountry {
   name: string | null;
   points: CensusPoint[];
   trailing12: CensusTrailing | null;
-}
-export function getCensusCountry(code: string) {
-  return request<CensusCountry>(`/pulse/census/country/${encodeURIComponent(code)}`);
 }
 export interface ForeignBorn {
   status: CensusStatus;

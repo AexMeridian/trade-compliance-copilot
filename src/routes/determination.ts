@@ -1,4 +1,5 @@
 import { Hono } from 'hono';
+import { cachedAggregate } from '../lib/pulse/aggregateCache';
 import type { Env } from '../types/env.js';
 import { getCaseFile, saveCaseFile, logCaseEvent, canWriteCase, CASE_TOKEN_HEADER, CASE_WRITE_FORBIDDEN } from '../lib/caseStore.js';
 import { getRateBearingHtsLine, getApplicableOverlays, searchEccn, getEccnByCode, getCountryCoverage, getCountryChartRows, getAllEccn, countEccn, getCountryGroups } from '../lib/db.js';
@@ -55,7 +56,7 @@ determinationRoute.post('/:id/determination', async (c) => {
   }
 
   const entryDateGiven = reqBody.entry_date;
-  if (entryDateGiven !== undefined && !(typeof entryDateGiven === 'string' && /^d{4}-d{2}-d{2}$/.test(entryDateGiven) && !Number.isNaN(Date.parse(entryDateGiven)))) {
+  if (entryDateGiven !== undefined && !(typeof entryDateGiven === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(entryDateGiven) && !Number.isNaN(Date.parse(entryDateGiven)))) {
     return c.json({ error: 'entry_date must be a date in YYYY-MM-DD form when provided.' }, 400);
   }
   if (reqBody.transport_mode !== undefined && !TRANSPORT_MODES.includes(reqBody.transport_mode as TransportMode)) {
@@ -233,8 +234,11 @@ determinationRoute.post('/:id/determination', async (c) => {
 
   const coverage = country ? await getCountryCoverage(c.env, country) : null;
   const chartRows = coverage && coverage.status === 'curated' ? await getCountryChartRows(c.env, country) : [];
+  // The chart's reason codes change only when the chart is reloaded, so one cached row replaces a table scan on every determination.
   const verifiedReasons = new Set(
-    (await c.env.DB.prepare(`SELECT DISTINCT reason_for_control AS r FROM country_chart`).all<{ r: string }>()).results.map((x) => x.r.replace(/\d+$/, ''))
+    await cachedAggregate(c.env, 'chart-reasons', 6 * 3600_000, async () =>
+      (await c.env.DB.prepare(`SELECT DISTINCT reason_for_control AS r FROM country_chart`).all<{ r: string }>()).results.map((x) => x.r.replace(/\d+$/, ''))
+    )
   );
   const groupInfo = await getCountryGroups(c.env, country).catch(() => null);
   const decision = decideExportLicense({

@@ -97,7 +97,7 @@ app.use('/api/pulse/power', edgeCache(3600, (url) => `${url.origin}${url.pathnam
 const DB_CACHED: [string, number][] = [
   ['connections', 3600], ['convergence', 3600], ['related', 3600], ['tariffs', 3600], ['recent-listings', 1800], ['live-arcs', 1800],
   ['sanctions', 21600], ['gta', 21600], ['wro', 21600], ['cofer', 21600], ['tic', 21600], ['export-control-chart', 21600],
-  ['everyday', 3600], ['un-alignment', 21600], ['home', 600],
+  ['everyday', 3600], ['un-alignment', 21600], ['home', 600], ['stats', 21600],
 ];
 for (const [p, ttl] of DB_CACHED) app.use(`/api/pulse/${p}`, dbCache(ttl, pulseCacheKey(p)));
 

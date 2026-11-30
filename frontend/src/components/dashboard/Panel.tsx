@@ -16,7 +16,6 @@ export const SECTION_HUE: Record<string, string> = {
 export const hueStyle = (section: string) => ({ '--dash-hue': SECTION_HUE[section] ?? 'var(--color-accent)' }) as React.CSSProperties;
 
 export const pct = (n: number, digits = 1) => `${n >= 0 ? '+' : '−'}${Math.abs(n).toFixed(digits)}%`;
-export const upDown = (n: number | null, span: string) => (n == null ? '' : Math.abs(n) < 0.05 ? `unchanged ${span}` : `${n > 0 ? 'up' : 'down'} ${Math.abs(n).toFixed(1)}% ${span}`);
 export const shortDate = (iso: string) => {
   const d = new Date(`${iso.length === 7 ? `${iso}-01` : iso.slice(0, 10)}T00:00:00Z`);
   return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-US', { month: 'short', day: iso.length === 7 ? undefined : 'numeric', year: iso.length === 7 ? 'numeric' : undefined, timeZone: 'UTC' });

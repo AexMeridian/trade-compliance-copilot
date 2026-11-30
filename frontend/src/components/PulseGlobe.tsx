@@ -339,7 +339,11 @@ export function PulseGlobe({
 
   useEffect(() => {
     let live = true;
-    loadWorld().then((w) => live && setWorld(w));
+    loadWorld()
+      .then((w) => live && setWorld(w))
+      .catch(() => {
+        worldPromise = null; // a failed chunk load can be retried on the next mount
+      });
     return () => {
       live = false;
     };

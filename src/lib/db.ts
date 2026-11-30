@@ -166,8 +166,8 @@ async function addHeadingSubheadings(env: Env, rows: HtsCandidateRow[]): Promise
   if (headings.length === 0) return rows;
   const have = new Set(rows.map((r) => r.id));
   const out = [...rows];
-  for (const h of headings) {
-    const { results } = await env.DB.prepare(
+  // The (up to three) heading lookups are independent, so they run together; rows are merged in heading order, as before.
+  const found = await Promise.all(headings.map((h) => env.DB.prepare(
       `WITH RECURSIVE d(id, depth) AS (
          SELECT id, 0 FROM hts_lines WHERE id = ?1
          UNION ALL
@@ -179,7 +179,8 @@ async function addHeadingSubheadings(env: Env, rows: HtsCandidateRow[]): Promise
        ORDER BY length(replace(htsno, '.', '')), htsno LIMIT 40`
     )
       .bind(h.id)
-      .all<HtsCandidateRow>();
+      .all<HtsCandidateRow>()));
+  for (const { results } of found) {
     for (const r of results) {
       if (!have.has(r.id)) {
         have.add(r.id);
@@ -619,7 +620,7 @@ export async function getApplicableOverlays(
     const china =
       digits.length >= 8
         ? await env.DB.prepare(`SELECT * FROM tariff_overlays WHERE program = 'sec301_china' AND hts_pattern = ?1`).bind(digits.slice(0, 8)).all<TariffOverlayRow>()
-        : await env.DB.prepare(`SELECT * FROM tariff_overlays WHERE program = 'sec301_china' AND hts_pattern LIKE ?1`).bind(`${digits}%`).all<TariffOverlayRow>();
+        : await env.DB.prepare(`SELECT * FROM tariff_overlays WHERE program = 'sec301_china' AND hts_pattern >= ?1 AND hts_pattern < ?2`).bind(digits, `${digits}~`).all<TariffOverlayRow>();
     matched.push(...china.results);
   }
   return matched;

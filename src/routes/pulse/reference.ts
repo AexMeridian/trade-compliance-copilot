@@ -26,16 +26,21 @@ referenceRoute.get('/tariffs', async (c) => {
   const limit = clampInt(c.req.query('limit'), { default: 50, min: 1, max: 200 });
   const offset = clampInt(c.req.query('offset'), { default: 0, min: 0, max: MAX_OFFSET });
 
-  const where = `(?1 IS NULL OR program = ?1) AND (?2 IS NULL OR country_scope = ?2)`;
+  // Only the filters that were given, so each combination is a plain equality the program index can use (the old `?1 IS NULL OR ...` form could not).
+  const conds: string[] = [];
+  const params: (string | number)[] = [];
+  if (program) conds.push(`program = ?${params.push(program)}`);
+  if (country) conds.push(`country_scope = ?${params.push(country)}`);
+  const where = conds.length ? conds.join(' AND ') : '1=1';
   const [{ results }, total, programs] = await Promise.all([
     c.env.DB.prepare(
       `SELECT program, hts_pattern, country_scope, rate_pct, rate_type, legal_basis, effective_date, expiration_date, source_url, source_tier, data_as_of
        FROM tariff_overlays WHERE ${where}
-       ORDER BY program, country_scope, hts_pattern LIMIT ?3 OFFSET ?4`
+       ORDER BY program, country_scope, hts_pattern LIMIT ?${params.length + 1} OFFSET ?${params.length + 2}`
     )
-      .bind(program, country, limit, offset)
+      .bind(...params, limit, offset)
       .all(),
-    c.env.DB.prepare(`SELECT COUNT(*) AS n FROM tariff_overlays WHERE ${where}`).bind(program, country).first<{ n: number }>(),
+    c.env.DB.prepare(`SELECT COUNT(*) AS n FROM tariff_overlays WHERE ${where}`).bind(...params).first<{ n: number }>(),
     c.env.DB.prepare(`SELECT DISTINCT program FROM tariff_overlays ORDER BY program`).all<{ program: string }>(),
   ]);
 

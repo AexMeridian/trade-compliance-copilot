@@ -114,7 +114,7 @@ homeRoute.get('/home', async (c) => {
   // are a nice-to-have (a "how stale is this" caption), not core data, so a
   // D1 hiccup here (an outage, a quota day) must not 500 the whole page when
   // every panel above already came back fine.
-  const states = await c.env.DB.prepare('SELECT source_key, last_success_at FROM pulse_feed_state')
+  const states = await c.env.DB.prepare("SELECT source_key, last_success_at FROM pulse_feed_state WHERE source_key IN ('news', 'quotes', 'fx', 'macro')")
     .all<{ source_key: string; last_success_at: string | null }>()
     .catch(() => ({ results: [] as { source_key: string; last_success_at: string | null }[] }));
   // "Freshness" here means the same thing for every source: when did the

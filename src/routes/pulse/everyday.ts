@@ -166,9 +166,9 @@ everydayRoute.get('/duty', async (c) => {
   if (!line || !line.general_rate.trim()) {
     // A short code (a heading such as 7323.93) has no rate of its own: offer the rate-bearing lines under it, or use the only one.
     const { results: choices } = await c.env.DB.prepare(
-      `SELECT htsno, description, general_rate FROM hts_lines WHERE htsno LIKE ?1 AND TRIM(general_rate) != '' ORDER BY htsno LIMIT 40`
+      `SELECT htsno, description, general_rate FROM hts_lines WHERE htsno >= ?1 AND htsno < ?2 AND TRIM(general_rate) != '' ORDER BY htsno LIMIT 40`
     )
-      .bind(`${dotted}%`)
+      .bind(dotted, `${dotted}~`)
       .all<{ htsno: string; description: string; general_rate: string }>()
       .catch(() => ({ results: [] as { htsno: string; description: string; general_rate: string }[] }));
     if (choices.length === 1) line = await getRateBearingHtsLine(c.env, choices[0].htsno).catch(() => null);

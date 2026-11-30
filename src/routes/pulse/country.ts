@@ -51,8 +51,8 @@ const COUNTRY_SAMPLE_HS6: Record<string, { hs6: string; label: string }[]> = {
 };
 
 async function resolveHs6(env: Env, hs6: string): Promise<HtsCandidateRow | null> {
-  return env.DB.prepare(`SELECT *, 0 AS score FROM hts_lines WHERE htsno LIKE ?1 AND TRIM(general_rate) != '' ORDER BY htsno LIMIT 1`)
-    .bind(`${hs6}%`)
+  return env.DB.prepare(`SELECT *, 0 AS score FROM hts_lines WHERE htsno >= ?1 AND htsno < ?2 AND TRIM(general_rate) != '' ORDER BY htsno LIMIT 1`)
+    .bind(hs6, `${hs6}~`)
     .first<HtsCandidateRow>()
     .catch(() => null);
 }

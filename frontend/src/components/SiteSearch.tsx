@@ -27,7 +27,7 @@ export function SiteSearch() {
 
   const [index, setIndex] = useState<SearchIndex | null>(null);
   useEffect(() => {
-    if (open && !index) void import('../lib/siteSearch').then(setIndex);
+    if (open && !index) import('../lib/siteSearch').then(setIndex).catch(() => {});
   }, [open, index]);
 
   const results = useMemo(() => {

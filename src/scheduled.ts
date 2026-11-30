@@ -96,7 +96,7 @@ const DAILY_JOBS: RefreshJob[] = [
       // Also trims the refresh log (about 25 rows a day) to the last 90 days, so it cannot grow without end.
       await env.DB.prepare(`DELETE FROM data_refresh_log WHERE finished_at < date('now', '-90 days')`).run().catch(() => undefined);
       // Daily counters (shared Claude cap, per-visitor quota) and expired citable snapshots would otherwise accumulate forever.
-      await env.DB.prepare(`DELETE FROM pulse_feed_state WHERE (source_key LIKE 'claude-calls:%' AND substr(source_key, 14, 10) < date('now', '-35 days')) OR (source_key LIKE 'claude-ip:%' AND substr(source_key, 11, 10) < date('now', '-35 days'))`).run().catch(() => undefined);
+      await env.DB.prepare(`DELETE FROM pulse_feed_state WHERE (source_key >= 'claude-calls:' AND source_key < 'claude-calls;' AND substr(source_key, 14, 10) < date('now', '-35 days')) OR (source_key >= 'claude-ip:' AND source_key < 'claude-ip;' AND substr(source_key, 11, 10) < date('now', '-35 days'))`).run().catch(() => undefined);
       await env.DB.prepare(`DELETE FROM model_cache WHERE created_at < date('now', '-14 days')`).run().catch(() => undefined);
       return { source: 'case_expiry', rows: await purgeExpiredCases(env) };
     },

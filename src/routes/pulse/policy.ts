@@ -4,13 +4,18 @@ import type { PulseAction, TempoPoint } from '../../lib/pulse/types.js';
 import type { PulseApp } from './util.js';
 import { clampInt, csvParam } from './util.js';
 import { cachedAggregate } from '../../lib/pulse/aggregateCache.js';
+import { escapeLike } from '../../lib/feed.js';
+
+// Each filter list is capped (the syndication feeds cap at 10 too): every extra keyword is another LIKE scan over every notice.
+const MAX_FILTER_VALUES = 10;
 
 export const policyRoute: PulseApp = new Hono<{ Bindings: Env }>();
 
 policyRoute.get('/feed', async (c) => {
   const limit = clampInt(c.req.query('limit'), { default: 30, min: 1, max: 100 });
-  const tags = csvParam(c.req.query('tag'));
-  const keywords = csvParam(c.req.query('q'));
+  const tags = csvParam(c.req.query('tag')).slice(0, MAX_FILTER_VALUES);
+  // LIKE wildcards are escaped so a keyword matches literally, as in the syndication feeds.
+  const keywords = csvParam(c.req.query('q')).slice(0, MAX_FILTER_VALUES).map(escapeLike);
   // `countries` is stored as a JSON array string, e.g. '["CN","MX"]' -- the
   // quotes around the code in the LIKE pattern anchor the match to a whole
   // array element, so a 2-letter code can't accidentally match inside a
@@ -19,11 +24,11 @@ policyRoute.get('/feed', async (c) => {
   // *requested* list rather than building one `?N` placeholder per value --
   // that keeps the query text (and its positional param count) fixed
   // regardless of how many comma-separated values were passed.
-  const countries = csvParam(c.req.query('country'));
+  const countries = csvParam(c.req.query('country')).slice(0, MAX_FILTER_VALUES);
   const { results } = await c.env.DB.prepare(
     `SELECT * FROM trade_policy_actions
      WHERE (?1 = '[]' OR EXISTS (SELECT 1 FROM json_each(?1) je WHERE tag = je.value))
-       AND (?2 = '[]' OR EXISTS (SELECT 1 FROM json_each(?2) je WHERE title LIKE '%' || je.value || '%' OR abstract LIKE '%' || je.value || '%'))
+       AND (?2 = '[]' OR EXISTS (SELECT 1 FROM json_each(?2) je WHERE title LIKE '%' || je.value || '%' ESCAPE '\\' OR abstract LIKE '%' || je.value || '%' ESCAPE '\\'))
        AND (?3 = '[]' OR EXISTS (SELECT 1 FROM json_each(?3) je WHERE countries LIKE '%"' || je.value || '"%'))
      ORDER BY publication_date DESC, document_number DESC LIMIT ?4`
   )

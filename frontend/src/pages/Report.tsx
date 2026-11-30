@@ -50,9 +50,13 @@ export function Report() {
 
   useEffect(() => {
     if (!id) return;
+    let live = true;
     getReport(id)
-      .then(setData)
-      .catch((e) => setLoadError((e as Error).message));
+      .then((r) => live && setData(r))
+      .catch((e) => live && setLoadError((e as Error).message));
+    return () => {
+      live = false;
+    };
   }, [id]);
 
   async function handleDelete() {

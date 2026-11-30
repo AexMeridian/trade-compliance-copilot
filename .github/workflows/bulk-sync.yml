@@ -62,6 +62,9 @@ jobs:
           } > /tmp/msg.txt
           git commit -q -F /tmp/msg.txt
           git pull --rebase origin main
+          # A migration pushed to main while this ran could share the number just allocated: re-check before pushing.
+          npx tsx tests/migrations.test.ts
+          npx tsx tests/migrations-exec.test.ts
           git push origin HEAD:main
       # After the data is committed, so a chapter that failed to download turns the run red (GitHub emails the owner) without losing the chapters that worked.
       - name: Fail the run if any download failed

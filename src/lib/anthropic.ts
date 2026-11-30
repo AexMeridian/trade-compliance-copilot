@@ -189,7 +189,6 @@ async function readModelCache<T>(env: Env, key: string): Promise<T | null> {
     const cutoff = new Date(Date.now() - MODEL_CACHE_DAYS * 86_400_000).toISOString();
     const row = await env.DB.prepare(`SELECT output FROM model_cache WHERE cache_key = ?1 AND created_at > ?2`).bind(key, cutoff).first<{ output: string }>();
     if (!row) return null;
-    await env.DB.prepare(`UPDATE model_cache SET hits = hits + 1 WHERE cache_key = ?1`).bind(key).run();
     return JSON.parse(row.output) as T;
   } catch {
     return null;
