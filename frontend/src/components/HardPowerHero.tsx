@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import type { NewsItem, PulseAction, PulseMarkets, PulseSummary } from '../types/pulse';
 import { PulseCountryCard } from './PulseCountryCard';
 import { MeasureHero, type HeroMeasure } from './MeasureHero';
-import { RankedBars, type BarRow } from './RankedBars';
+import { type BarRow } from './RankedBars';
+import { MeasureAtlas, type AtlasMeasure } from './MeasureAtlas';
 import { PulseDelta } from './PulseDelta';
 import { COUNTRY_LABELS } from '../lib/pulseCountries';
 import { TARIFF_COUNTRY_LABELS } from '../lib/pulseTariffCountries';
@@ -88,6 +89,16 @@ export function HardPowerHero({
         .map(({ code, latest }) => ({ code, label: `${code === 'US' ? 'United States' : COUNTRY_LABELS[code] ?? code} (${latest[0].slice(0, 4)})`, value: latest[1], text: `${latest[1].toFixed(1)}%` })),
     [natoDefense]
   );
+  // Each country-by-country measure is drawn as a shaded globe (the same atlas Soft Power uses); the figures are also in its table.
+  const atlas = (id: string, label: string, rows: BarRow[], format: (v: number) => string, asOf?: string | null, note?: string): AtlasMeasure => ({
+    id,
+    label,
+    kind: 'sequential',
+    values: Object.fromEntries(rows.map((r) => [r.code, r.value])),
+    format,
+    asOf: asOf ?? null,
+    note: note ?? null,
+  });
   const usDefense = defenseRows.find((r) => r.code === 'US');
   const coferLatest = coferPoints.length > 0 ? coferPoints[coferPoints.length - 1] : null;
   const coferFirst = coferPoints.length > 0 ? coferPoints[0] : null;
@@ -97,9 +108,6 @@ export function HardPowerHero({
 
   const forcedLaborDate = summary?.countryTariffs.forcedLabor[0]?.asOf;
   const canadaExtra = summary?.countryTariffs.extra[0];
-  // The extra tariff only takes a couple of distinct rates, so a ranked bar chart would be a
-  // wall of identical bars. Group the countries by rate instead.
-  const tiers = [...new Set(tariffRows.map((r) => r.value))].sort((x, y) => y - x).map((rate) => ({ rate, rows: tariffRows.filter((r) => r.value === rate) }));
   const measures: HeroMeasure<MeasureId>[] = [
     {
       id: 'sanctions',
@@ -123,7 +131,7 @@ export function HardPowerHero({
       body: sanctionsFailed ? (
         <p className="text-sm text-hero-ink-faint">Not available right now.</p>
       ) : sanctions ? (
-        <RankedBars rows={sanctionRows} activeCountry={activeCountry} onSelect={onCountry} />
+        <MeasureAtlas measure={atlas('sanctions', 'Sanctioned parties', sanctionRows, fmt)} activeCountry={activeCountry} onSelect={onCountry} />
       ) : (
         <p className="text-sm text-hero-ink-faint">Counting the lists…</p>
       ),
@@ -142,32 +150,7 @@ export function HardPowerHero({
         ) : (
           'No country-specific extra tariff is on record right now.'
         ),
-      body: (
-        <div className="flex flex-col gap-5">
-          {tiers.map((t) => (
-            <div key={t.rate}>
-              <p className="text-sm font-semibold">
-                {t.rate}% extra <span className="font-normal text-hero-ink-muted">on {t.rows.length} countries</span>
-              </p>
-              <div className="mt-2 flex flex-wrap gap-1.5">
-                {t.rows.map((r) => (
-                  <button
-                    key={r.code}
-                    type="button"
-                    onClick={() => onCountry(r.code)}
-                    aria-pressed={activeCountry === r.code}
-                    className={`rounded-full border px-2.5 py-1 text-[12.5px] ${
-                      activeCountry === r.code ? 'border-hue-orange bg-hue-orange/15 text-hue-orange-ink' : 'border-hero-border text-hero-ink hover:border-hero-border-strong hover:bg-hero-card-bg'
-                    }`}
-                  >
-                    {r.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      ),
+      body: <MeasureAtlas measure={atlas('tariff', 'Forced-labor tariff', tariffRows, (v) => `${v}%`, forcedLaborDate, 'Extra tariff rate, in percent of the goods value.')} activeCountry={activeCountry} onSelect={onCountry} />,
     },
     {
       id: 'notices',
@@ -185,7 +168,7 @@ export function HardPowerHero({
           . This counts Federal Register documents, including corrections and comment periods, and a notice can name several countries.
         </>
       ) : null,
-      body: <RankedBars rows={noticeRows} activeCountry={activeCountry} onSelect={onCountry} />,
+      body: <MeasureAtlas measure={atlas('notices', 'New notices', noticeRows, fmt)} activeCountry={activeCountry} onSelect={onCountry} />,
     },
     {
       id: 'reserves',
@@ -214,7 +197,7 @@ export function HardPowerHero({
       ) : (
         'NATO defense-spending figures are not available right now.'
       ),
-      body: <RankedBars rows={defenseRows} activeCountry={activeCountry} onSelect={onCountry} />,
+      body: <MeasureAtlas measure={atlas('defense', 'Defense spending', defenseRows, (v) => `${v.toFixed(1)}%`, null, 'Share of each economy, NATO estimates; only NATO allies have a reading.')} activeCountry={activeCountry} onSelect={onCountry} />,
     },
     {
       id: 'currencies',
@@ -267,6 +250,7 @@ export function HardPowerHero({
       syncing={syncing}
       updatedText={updatedText}
       ready={summary !== null}
+      centered
     />
   );
 }

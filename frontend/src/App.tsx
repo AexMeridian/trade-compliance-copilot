@@ -168,11 +168,11 @@ export default function App() {
           </Link>
           <nav aria-label="Main" className="flex shrink-0 items-center gap-0.5 sm:gap-1">
             {/* Below lg the five main pages live in the bottom tab bar (MobileTabBar); this row shows them from lg up. */}
-            <NavLink to="/dashboard" className={(s) => `${navClass(s)} hidden lg:block`}>
-              Dashboard
-            </NavLink>
             <NavLink to="/" end className={(s) => `${navClass(s)} hidden lg:block`}>
               Wire
+            </NavLink>
+            <NavLink to="/dashboard" className={(s) => `${navClass(s)} hidden lg:block`}>
+              Dashboard
             </NavLink>
             <NavLink to="/calculator" className={(s) => `${navClass(s)} hidden lg:block`}>
               Calculator <span className="ml-0.5 hidden align-middle text-[10px] font-bold uppercase tracking-wide lg:inline">Beta</span>
