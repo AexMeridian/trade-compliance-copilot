@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T23:14:09.061Z",
+ "generatedAt": "2026-12-01T07:50:02.067Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -299,6 +299,585 @@
     "removed": [],
     "addedCount": 0,
     "removedCount": 0,
+    "updatedCount": 1
+   }
+  },
+  "2026-12-01": {
+   "csl": {
+    "added": [
+     {
+      "uid": "7f4b33ced9c33786f3de14400b427233d667d7a3cd64f28a0bb368f6",
+      "name": "MAHAN AIRWAYS",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "d124238b9befedd21a557fffdb43566139d68935a871afcbba2b5368",
+      "name": "PEJMAN MAHMOOD KOSARAYANIFARD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "cf725328a88804211d33d5dac65507c3dec5c84a91dbf00f8915dcf8",
+      "name": "KOSARIAN FARD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "e491a8a7e946bf4ae3000a66aae5e2d17f0654f43822367f77806c54",
+      "name": "MAHMOUD AMINI",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "15be9bc1c7f521781e3ff5d0eaebda801dadca33fa0c7b6ca589c238",
+      "name": "MAHMOUD AMINI",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "38354d43c78b208084f4a335ff56f41a8888b45a07d0dc799204ea03",
+      "name": "MAHMOUD AMINI",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "387ddb5c33537f6e60a9fb580c418afa2ae74be47a4017006c9b1c15",
+      "name": "KERMAN AVIATION",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "7c0ac2a50183e3788d74ee3b4cb66162595a63af82aa3ac5541e6d4c",
+      "name": "SIRJANCO TRADING LLC",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "d9881525ab7d3867095160c9d3785e5df39f8a92a55279bb8bcb45fb",
+      "name": "GIE KERMAN AVIATION",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "0054a6dc0855de087c1c0ef860383ae3942a87d3fc3c65967a2977ba",
+      "name": "MAHAN AIR GENERAL TRADING LLC",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "808fa2329cbff60780e0d0811cbce25d713d0f6d84590f771f31e7cb",
+      "name": "MEHDI BAHRAMI",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "721995aed468491de6d2c30dbce1bd266537e6f346a6d62f7c27cb67",
+      "name": "AL NASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f9b21cae69c88b46a471d978889e59181a9437c4a956ef67df76afb1",
+      "name": "AL-NASER  AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "37391337ce6cebd6a496450b5ab4c48996bfeba916c05c27f80736b8",
+      "name": "ALNASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "2553da6aa8c1793f540d6cc8ff6e3d121e803c75818ac73f1467280a",
+      "name": "AIR FREIGHT LTD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "6e405b5c8e5d02b3c30d90811724d6acdaec9649a07a8cf104a2ad4f",
+      "name": "AL NASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "486c3bb32d890f635c6ba2942cb20369eabd46ca77065d5b85f6cd18",
+      "name": "AL-NASER  AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "0dc467d23c3301c5f0fa7f024b26f438920113279caac3bd28cbb6d0",
+      "name": "ALNASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "7adef71fd5f00e1c9b6a1e3a1e2b51daab3ca9293bdd483ebadd5e41",
+      "name": "AIR FREIGHT LTD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "47acd2a99caf46772a2ecc22727787a8c8baf344283dd2f5840a3b3f",
+      "name": "AL NASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "2e5d55d25dbe3bb7d8b52156d87a5dfe0a8e69a6e3d0b7e5798d2be5",
+      "name": "AL-NASER  AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ced66c9e9d82982ad32eb5d6e9253ad5cc42cd396d3fc13262137234",
+      "name": "ALNASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "208634c8ef3228c946142c1864f07eb1e2cc39efd9f2175d4412941f",
+      "name": "AL NASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "35952cff935f83182d38c00df92aed13b60a0b612c313cdd1bbc0b4e",
+      "name": "AL-NASER  AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "34a6a605e0eabcd1c1affb603e577526bf25b02c57f6b41b4a5feaa8",
+      "name": "ALNASER AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ba73caa9ba6b4674e64381afeb29795825c13fbffb7e15a998787a2c",
+      "name": "AIR FREIGHT LTD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f29ad40d2559ee6e38e426955250399bdcb677a11c7ae20e758cdc8b",
+      "name": "ALI ABDULLAH ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "231c89b89228efa66f766a4289749eeeaea71ff8960c5733b98a063f",
+      "name": "ALI ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "723197f2529a9494555890b1a9c22bfa4e7993efd58d5eed3c7fd5d3",
+      "name": "ALI ABDULLAH AHMED ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8f12e0764f4bc2377270b5fe88fe29e8ad3e2752fa60eda2598c7b7d",
+      "name": "ALI ABDULLAH ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "c3a480be26db564d20edb1a6ffd4f851e25026cc6e9e9d085ba1381c",
+      "name": "ALI ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "00142a7e5646f004c8080af594e4ee682b0b2f3c3ae0640a28fc92c2",
+      "name": "ALI ABDULLAH AHMED ALHAY",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "3b8070995c0d6e58bf369ecc642eb599876544555dd7d64d496e489b",
+      "name": "BAHAR SAFWA GENERAL TRADING",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "b1e048a74810178bdca83072e3c1d299e41d5c15351af43721169384",
+      "name": "SKY BLUE BIRD GROUP",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "99e97263ce1b26771edd3c2d2b3840b34b94c34eeeb790da7211e372",
+      "name": "SKY BLUE BIRD AVIATION",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "fab642692c5e781554e13ba3d812a67bd8f83c0106b41d9624861b61",
+      "name": "SKY BLUE BIRD LTD",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f57b4cbdaff35993018cac872b28a4fe627fa1fffb1a04159be591fd",
+      "name": "SKY BLUE BIRD FZC",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "a09d7effe08efaf98eeb127eb782a7c21faf86c817f358aa74686953",
+      "name": "ISSAM SHAMMOUT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "64a686cb94745b680950aa8cad4a55ecc8e3badba61b5b26fd433a94",
+      "name": "ISSAM SHAMMOUT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "60f9b1d3b7b16d590a51a0095e9f1a2ddc92d525fa48dc58be8da98e",
+      "name": "ISSAM SHAMMOUT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8c4a0e7e9a27b8e45c1a180c6c1b773ff46f0440b2f7def0e49c1571",
+      "name": "MUHAMMAD ISAM MUHAMMAD ANWAR NUR SHAMMOUT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "9842b6b0ae32822e97adec74be1ade018b3578ecaec2b6dbc45858b5",
+      "name": "MUHAMMAD ISAM MUHAMMAD ANWAR NUR SHAMMOUT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "65f71363e2aa649a8a59410a8d605d3e708d9a455f9b6cc765ee1719",
+      "name": "ISSAM ANWAR",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "3127202e3ebbf35b7f884e04668ac2ade4f568e2c643c5bdf1dd1dc4",
+      "name": "ISSAM ANWAR",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "377fa45a0078edcb0117b8fdd3fd98de1eb34bfebfa0a6cf49a3932c",
+      "name": "AL NASER WINGS AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "394e9d20b9231f2ee5617758cf80e575f54d6bb269889d5e309697bd",
+      "name": "AL NASER WINGS AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "4b9702424c9ffa481691281b74beeadd0c83e7f3d18c4a8dfeb5daaa",
+      "name": "AL NASER WINGS AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "af2660157da25bbd03ec0a5fc03dd10a149c97287a63a22096ee8fee",
+      "name": "AL NASER WINGS AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "c5607017e7047e8165b938a4d310b28dedf16d77bfa2dc9fbb3c8974",
+      "name": "PJSC AEROFLOT",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "7b8a5866b2e682b21c383b83b68d6552e87d58012ea93447bc1acef4",
+      "name": "AZUR AIR",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "02fba9e4466bf5a9514ca047c75e7a5ab0e275e5ce21e7d4763a43f5",
+      "name": "UTAIR AVIATION JSC,",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "fcf53e3d23bc31655bde7cfc7879db202f3d89f1c735794045e08614",
+      "name": "ROSSIYA AIRLINES",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "573571765cc97ceb55f5ac8cf9fa461336cace5b00f0d6848b6a4a66",
+      "name": "URAL AIRLINES JSC",
+      "detail": "Denied Persons List (DPL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "134818ba309fc0c4a20dc3cb206fa681dc636741be08c18d45f2f61e",
+      "name": "MAHAN AIRWAYS",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "6786f617e966a051546758b538c98c31adcf5267564ebc13051fa15f",
+      "name": "PEJMAN MAHMOOD KOSARAYANIFARD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "0f9ad74e75a0c12bd3f2bb6ea4b5fce7542fceef37e5ba0f2d6fe088",
+      "name": "KOSARIAN FARD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "0813db680bf03867297adf2db084e9318abe50ca04d9aac65fe03591",
+      "name": "MAHMOUD AMINI",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "0a3b16362f9f60a5a5799fe17704a5a97123ef18f1422de74e5d24fd",
+      "name": "MAHMOUD AMINI",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "4ea1b4b0ef01db54fa357f626065b9cc320e2ebf4c4b774cb974fcd4",
+      "name": "MAHMOUD AMINI",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "7ac0514bb5210ab93b7de7cbcf59766ded238dd98cc316d295e91fb6",
+      "name": "KERMAN AVIATION",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "1376271adf0486e583041dcfed567de0c34d37ef38b2cd7a0cc9c942",
+      "name": "SIRJANCO TRADING LLC",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "5d07044025302ef4eebc3b849746368a5a4514c01799b7075852b227",
+      "name": "GIE KERMAN AVIATION",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "65f7aaf1ecce3dcf5d990af266025b30384744ae6a13cfdeda6d7e30",
+      "name": "MAHAN AIR GENERAL TRADING LLC",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "db0722cc40c2283eed6d7c96188e6bd32429e66c38daa10617a1321c",
+      "name": "MEHDI BAHRAMI",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "9543aec54895943f2eba7982713c685f87b646e40bb050070813614a",
+      "name": "AL NASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "8d736d5d20fe75f16af2c03014cbcbb5bb446c3407f7ff955d6d50c8",
+      "name": "AL-NASER  AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "8c2b36c31c55d53bae04d6df473a72067a460c0f339d57d37dbe983d",
+      "name": "ALNASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "f296a40d2d28f58990710168824101816aa300f68077f0116ebea401",
+      "name": "AIR FREIGHT LTD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "c8f094add67f1503b736436293bd6d67ecd011b62f2dac2129d93ab7",
+      "name": "AL NASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "695795440e8afdd147336327466b07d8a81a2711da17c12ecd67a1de",
+      "name": "AL-NASER  AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "99fda2f5a49f5f200806cd7e5481551fe9dfbbca3a7b64351ad85905",
+      "name": "ALNASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "826d20fb5916b6042e55ed0226aa8a826a4b80e38138f98a3364b3af",
+      "name": "AIR FREIGHT LTD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "49ffe9b227cd935ef1b46cb2a991fe5c58ba10dfbacb0940fc9c79dd",
+      "name": "AL NASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "bbdbe66ae12c38700e022256b6c02aea22b883d3dd38ea628fe77746",
+      "name": "AL-NASER  AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "0568b1d306776b5d26563981336b3f15b6c5e416cf6cd60006260711",
+      "name": "ALNASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "e7eeb44fb28a47a91c3d6e88e5a174b297d803cffb5860356156c70b",
+      "name": "AL NASER AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "9b33ecaa3513d7390e8292b4d90eb9522eed802c601c443dd7262fdb",
+      "name": "AIR FREIGHT LTD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "b1bca8bc7652127ea9fb921caa5bf706f93b1e5e9c83833dbabfd103",
+      "name": "ALI ABDULLAH ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "c36d5cc50b72b7fca5a6493d1a0e52448a32c7d5b3d30dd9951e65e0",
+      "name": "ALI ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "5a7a975108b0b2522a9f295e9f0cd39bc3ed9d75938f131deacba59d",
+      "name": "ALI ABDULLAH AHMED ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "6ff2504b44749efe18b1e80b8bee103105c2c7c65cb698a926d31ad9",
+      "name": "ALI ABDULLAH ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "fb88f876110763beed74339c4b35920d86671e8292d9a95e04e1eb37",
+      "name": "ALI ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "5bf33015dba44a6270dbaa62262c3869d1888e3ad223813b0805864e",
+      "name": "ALI ABDULLAH AHMED ALHAY",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "2f4f0111f9a5937e417eb46c9642e04d24ae98273b068c090229eeb4",
+      "name": "SKY BLUE BIRD GROUP",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "2a589c5039836d8d51b4c0a4b49192036fb41bc9885c99906dc9bf93",
+      "name": "SKY BLUE BIRD AVIATION",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "9de1748d72822c92857df72f1596b0e4287b630eca1c7f5ad217f762",
+      "name": "SKY BLUE BIRD LTD",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "30cbf9e2d86275c14885478eb464e8dac7ba0d8765383f05e0b440d6",
+      "name": "SKY BLUE BIRD FZC",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "79af268cd1a4b86346ad6a09d39758d175912d844a6fc812e1bb0f1c",
+      "name": "ISSAM SHAMMOUT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "2dd6dc26647579d71922067f26be5327109cbaae29b88216ed7c9a98",
+      "name": "ISSAM SHAMMOUT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "3ccf8ece9ae09c9736f0ecef0fbf7991f491dd0169dae66f51b90ee3",
+      "name": "ISSAM SHAMMOUT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "7c787c5a63c18af459dcd2a71f4cfaf2f6d2e9e1584a1ab1b3f8083c",
+      "name": "MUHAMMAD ISAM MUHAMMAD ANWAR NUR SHAMMOUT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "e4a5dfce6dc9f83668a0d5e7751aff872550c07864eb3a702c216ba3",
+      "name": "MUHAMMAD ISAM MUHAMMAD ANWAR NUR SHAMMOUT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "633a4932e98a13bf3603bdffb658be66cf62270c0b7c7130ec53162f",
+      "name": "ISSAM ANWAR",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "33dd8eb1feb989c98a8119fe9a2c7e5ffc3cf18afa6c85eeb6400230",
+      "name": "ISSAM ANWAR",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "58b835a038ded4c6dd148226723fa6b843f50a0af58cd2f5abe1c071",
+      "name": "AL NASER WINGS AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "f05ee317217c2d2057056aa0bbd9305fa40145b47bc229567779562f",
+      "name": "AL NASER WINGS AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "3803420acfc15b8ada40a981b5bb08b2000104eda17bc379dd7b246c",
+      "name": "AL NASER WINGS AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "ca4c265807ad59051987fc5fbe9ef0debb92fb4bae7c0b8a69b243b1",
+      "name": "AL NASER WINGS AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "1d6ca9a675764b253af523e62f0e69833a69c554e54d1128a1593c7a",
+      "name": "PJSC AEROFLOT",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "642715d1625402f8a5ae7b84f0c9ea70f3e92cfed8c56fea57790f63",
+      "name": "AZUR AIR",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "1c9ad49f655038f54ce330ad4f09c62d5ff6546ef3ea31654271b330",
+      "name": "UTAIR AVIATION JSC,",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "1425ba169b06b84f203576bb95d1f20b921f63d925ba501d059740ed",
+      "name": "ROSSIYA AIRLINES",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "25b989d17378caffa71aa9300f665ac352380c07250243c6288e8693",
+      "name": "URAL AIRLINES JSC",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     }
+    ],
+    "addedCount": 53,
+    "removedCount": 50,
     "updatedCount": 1
    }
   }
