@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T07:50:02.067Z",
+ "generatedAt": "2026-12-02T14:32:48.855Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -878,6 +878,41 @@
     ],
     "addedCount": 53,
     "removedCount": 50,
+    "updatedCount": 1
+   }
+  },
+  "2026-12-02": {
+   "csl": {
+    "added": [],
+    "removed": [
+     {
+      "uid": "071d456989003be9e970706ab299f726fbc8b4d04389b37218e2b61c",
+      "name": "Bearings on Lipetsk LLC (Russian entity); and any successor, sub-unit, or subsidiary thereof",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "a54ab0dfee3b618f702311339ade5b5ba629c93a98ddeb452432c0fc",
+      "name": "Dandong Mason-Age Trade Co Ltd. (PRC entity); and any successor, sub-unit, or subsidiary thereof",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "b0ea04c2f63700b33f5e3184aed5720bb5748cd4d977dd1f58bf47d5",
+      "name": "Igor Aleksandrovich Michurin (Russian national); and any successor, sub-unit, or subsidiary thereof",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "5844889d798b9671415c1006b9dfbb3cf53a97a44efba89ad3030b9a",
+      "name": "Kim Sang-ch'o'l (Kim Sang Chang Chol) (DPRK national)",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "3de0d10948147e1dd189eb6aa4883cb27e9c6e8d79fc91dc2942649e",
+      "name": "Ri Su'ung-ch'o'l (Ri Sung Chol) (DPRK national)",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     }
+    ],
+    "addedCount": 0,
+    "removedCount": 5,
     "updatedCount": 1
    }
   }
