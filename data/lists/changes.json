@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T14:32:48.855Z",
+ "generatedAt": "2026-12-03T18:57:20.068Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -914,6 +914,29 @@
     "addedCount": 0,
     "removedCount": 5,
     "updatedCount": 1
+   }
+  },
+  "2026-12-03": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "59177",
+      "name": "Omer Farooq BUTT",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59177"
+     }
+    ],
+    "removed": [],
+    "addedCount": 1,
+    "removedCount": 0,
+    "updatedCount": 1
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 2
    }
   }
  }
