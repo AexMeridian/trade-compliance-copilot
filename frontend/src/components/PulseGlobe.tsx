@@ -204,11 +204,16 @@ function loadWorld(): Promise<World> {
       const boxed = boxPolygons(c.geometry);
       const [[minLng, minLat], [maxLng0, maxLat]] = geoBounds(c);
       const maxLng = maxLng0 < minLng ? maxLng0 + 360 : maxLng0; // crosses the antimeridian
-      for (let lng = minLng; lng <= maxLng; lng += step) {
-        const x = lng > 180 ? lng - 360 : lng;
-        for (let lat = minLat; lat <= maxLat; lat += step) {
+      // Latitude is the outer loop at a fixed step; longitude's step widens toward the poles (by 1/cos(lat), capped) so dots stay
+      // roughly as far apart on the sphere as they are at the equator. A fixed degree-step in both would sample longitude far too
+      // densely up there -- a degree of longitude is almost no distance near a pole -- so each line of latitude turned into a solid
+      // band, with a gap before the next one: the high-latitude countries (Russia, Canada, Greenland) looked barcoded, not stippled.
+      for (let lat = minLat; lat <= maxLat; lat += step) {
+        const la = (lat * Math.PI) / 180;
+        const lngStep = Math.min(30, step / Math.max(Math.cos(la), 0.05));
+        for (let lng = minLng; lng <= maxLng; lng += lngStep) {
+          const x = lng > 180 ? lng - 360 : lng;
           if (!pointInPolygons(x, lat, boxed)) continue;
-          const la = (lat * Math.PI) / 180;
           const lo = (x * Math.PI) / 180;
           dots.push({ lng: x, lat, id: c.id, v: [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)] });
         }
