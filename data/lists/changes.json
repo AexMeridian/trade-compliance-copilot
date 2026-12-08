@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T23:21:27.948Z",
+ "generatedAt": "2026-12-08T05:45:03.893Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -946,6 +946,338 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 2
+   }
+  },
+  "2026-12-08": {
+   "sdn": {
+    "added": [],
+    "removed": [
+     {
+      "uid": "7283",
+      "name": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7283"
+     },
+     {
+      "uid": "7284",
+      "name": "AGROPECUARIA MIRALINDO S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7284"
+     },
+     {
+      "uid": "7286",
+      "name": "GANADERIA EL VERGEL LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7286"
+     },
+     {
+      "uid": "7287",
+      "name": "GANADERIAS BILBAO LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7287"
+     },
+     {
+      "uid": "7288",
+      "name": "INMOBILIARIA EL ESCORIAL LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7288"
+     },
+     {
+      "uid": "7289",
+      "name": "INMOBILIARIA LINARES LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7289"
+     },
+     {
+      "uid": "7290",
+      "name": "INMOBILIARIA PASADENA LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7290"
+     },
+     {
+      "uid": "7291",
+      "name": "INVERSIONES LA QUINTA Y CIA. LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7291"
+     },
+     {
+      "uid": "7292",
+      "name": "LADRILLERA LA CANDELARIA LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7292"
+     },
+     {
+      "uid": "7293",
+      "name": "MONTOYA LUNA E HIJOS Y CIA. S.C.S.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7293"
+     },
+     {
+      "uid": "7294",
+      "name": "ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7294"
+     },
+     {
+      "uid": "7295",
+      "name": "VISCAYA LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7295"
+     },
+     {
+      "uid": "7302",
+      "name": "Laura Victoria GOMEZ APONTE",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7302"
+     },
+     {
+      "uid": "7308",
+      "name": "Jairo Jose HURTADO ROMERO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7308"
+     },
+     {
+      "uid": "7316",
+      "name": "Maria Helena RUIZ CASTANO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7316"
+     },
+     {
+      "uid": "7576",
+      "name": "BANANERA AGRICOLA S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7576"
+     },
+     {
+      "uid": "7580",
+      "name": "COMPANIA DE FOMENTO MERCANTIL S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7580"
+     },
+     {
+      "uid": "7581",
+      "name": "CONSTRUCCIONES PROGRESO DEL PUERTO S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7581"
+     },
+     {
+      "uid": "7583",
+      "name": "CREDISA S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7583"
+     },
+     {
+      "uid": "7584",
+      "name": "CRIADERO LA LUISA E.U.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7584"
+     },
+     {
+      "uid": "7585",
+      "name": "DRAGADOS Y MUELLES GAVIOTA LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7585"
+     },
+     {
+      "uid": "7593",
+      "name": "MIRA E.U.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7593"
+     },
+     {
+      "uid": "7595",
+      "name": "OCCIDENTAL DE PAPELES LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7595"
+     },
+     {
+      "uid": "7600",
+      "name": "UNIDAS S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7600"
+     },
+     {
+      "uid": "7631",
+      "name": "TODOBOLSAS Y COLSOBRES",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7631"
+     },
+     {
+      "uid": "7665",
+      "name": "Radoslav BRDJANIN",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7665"
+     },
+     {
+      "uid": "7688",
+      "name": "Enver HADZIHASANOVIC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7688"
+     },
+     {
+      "uid": "7745",
+      "name": "Xhavit MORINA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7745"
+     },
+     {
+      "uid": "7753",
+      "name": "Mladen NALETILIC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7753"
+     },
+     {
+      "uid": "7766",
+      "name": "Nebojsa PAVKOVIC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7766"
+     },
+     {
+      "uid": "7814",
+      "name": "Simo ZARIC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7814"
+     },
+     {
+      "uid": "7819",
+      "name": "Leonardo DIAS DE MENDONCA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7819"
+     },
+     {
+      "uid": "8118",
+      "name": "Predrag KUJUNDZIC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=8118"
+     },
+     {
+      "uid": "9993",
+      "name": "Yolanda Sofia CANO ALZATE",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=9993"
+     },
+     {
+      "uid": "10001",
+      "name": "INVERSIONES MACARNIC PATINO Y CIA S.C.S.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10001"
+     },
+     {
+      "uid": "10003",
+      "name": "GOMEZ MARIN LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10003"
+     },
+     {
+      "uid": "10004",
+      "name": "GAVIOTAS LTDA.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10004"
+     },
+     {
+      "uid": "10369",
+      "name": "AZZA AIR TRANSPORT COMPANY LTD.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10369"
+     },
+     {
+      "uid": "10899",
+      "name": "Marcos Arturo BELTRAN LEYVA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10899"
+     },
+     {
+      "uid": "11530",
+      "name": "Ezequiel CARDENAS GUILLEN",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11530"
+     },
+     {
+      "uid": "11700",
+      "name": "Hector CONTRERAS NOVOA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11700"
+     },
+     {
+      "uid": "11726",
+      "name": "Hector BELTRAN LEYVA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11726"
+     },
+     {
+      "uid": "11833",
+      "name": "Pedro Oliveiro GUERRERO CASTILLO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11833"
+     },
+     {
+      "uid": "11868",
+      "name": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11868"
+     },
+     {
+      "uid": "11920",
+      "name": "Sergio PENA MENDOZA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11920"
+     },
+     {
+      "uid": "11926",
+      "name": "Victor Nazario CASTREJON PENA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11926"
+     },
+     {
+      "uid": "11948",
+      "name": "Luis REYES ENRIQUEZ",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=11948"
+     },
+     {
+      "uid": "12309",
+      "name": "Alfredo ALVAREZ ZEPEDA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12309"
+     },
+     {
+      "uid": "12416",
+      "name": "Deysi Yamile MOLANO TORRES",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12416"
+     },
+     {
+      "uid": "12423",
+      "name": "Danit Dario DORIA CASTILLO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12423"
+     },
+     {
+      "uid": "12440",
+      "name": "INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12440"
+     },
+     {
+      "uid": "12487",
+      "name": "Miguel RODRIGUEZ OLIVERA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12487"
+     },
+     {
+      "uid": "12751",
+      "name": "Manuel TORRES FELIX",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=12751"
+     },
+     {
+      "uid": "13367",
+      "name": "Suhayl Salim ABD EL-RAHMAN",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=13367"
+     },
+     {
+      "uid": "25355",
+      "name": "KHURAN",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=25355"
+     },
+     {
+      "uid": "29670",
+      "name": "Paul Herbert OQUIST KELLEY",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=29670"
+     },
+     {
+      "uid": "50101",
+      "name": "DIVINE POWER",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=50101"
+     },
+     {
+      "uid": "53889",
+      "name": "GLOBAL STAR",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=53889"
+     },
+     {
+      "uid": "54799",
+      "name": "URANUS",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=54799"
+     },
+     {
+      "uid": "56549",
+      "name": "KURDOS",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56549"
+     },
+     {
+      "uid": "56644",
+      "name": "DIANA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56644"
+     },
+     {
+      "uid": "56839",
+      "name": "AL DIAB II",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56839"
+     },
+     {
+      "uid": "57016",
+      "name": "FELICITA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=57016"
+     }
+    ],
+    "addedCount": 0,
+    "removedCount": 63,
+    "updatedCount": 16
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 1
    }
   }
  }
