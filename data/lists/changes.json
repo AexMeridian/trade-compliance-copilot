@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:45:03.893Z",
+ "generatedAt": "2026-12-09T02:50:11.520Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1271,6 +1271,244 @@
     "addedCount": 0,
     "removedCount": 63,
     "updatedCount": 16
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 1
+   }
+  },
+  "2026-12-09": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "59310",
+      "name": "SAPPHIRE MARITIME LTD",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59310"
+     },
+     {
+      "uid": "59311",
+      "name": "Mykhailo IVANOV",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59311"
+     },
+     {
+      "uid": "59312",
+      "name": "HAO FAN",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59312"
+     },
+     {
+      "uid": "59314",
+      "name": "POWERFUL SUPER LIMITED",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59314"
+     },
+     {
+      "uid": "59315",
+      "name": "ZINGER SHIPPING LLC FZ",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59315"
+     },
+     {
+      "uid": "59316",
+      "name": "SALUTE LEGEND",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59316"
+     },
+     {
+      "uid": "59317",
+      "name": "ALLIED CHARTERING S.A.",
+      "detail": "[\"SDGT\",\"IFSR\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59317"
+     },
+     {
+      "uid": "59318",
+      "name": "Oleksii KUZNETSOV",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59318"
+     },
+     {
+      "uid": "59322",
+      "name": "Ludmila ROMANOVSCAIA",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59322"
+     },
+     {
+      "uid": "59325",
+      "name": "MRK SHIPMANAGEMENT SRL",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59325"
+     },
+     {
+      "uid": "59326",
+      "name": "Viktor BARANSKYI",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59326"
+     },
+     {
+      "uid": "59328",
+      "name": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59328"
+     },
+     {
+      "uid": "59329",
+      "name": "Alexandros STERGIOPOULOS",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59329"
+     },
+     {
+      "uid": "59330",
+      "name": "ZOLOS SHIPPING SRL",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59330"
+     },
+     {
+      "uid": "59332",
+      "name": "Alina SAMSON",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59332"
+     },
+     {
+      "uid": "59334",
+      "name": "OCEAN WIND SHIPPING LTD",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59334"
+     },
+     {
+      "uid": "59335",
+      "name": "Ioannis FLOURIS",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59335"
+     },
+     {
+      "uid": "59338",
+      "name": "Karim Mohamed Osman HAMED",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59338"
+     },
+     {
+      "uid": "59339",
+      "name": "Labrini CHRISTOFORIDI",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59339"
+     },
+     {
+      "uid": "59340",
+      "name": "ARADAS ENERGY FZCO",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59340"
+     },
+     {
+      "uid": "59341",
+      "name": "AMSTRAD MARITIME LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59341"
+     },
+     {
+      "uid": "59342",
+      "name": "Ariadne IALAIA",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59342"
+     },
+     {
+      "uid": "59343",
+      "name": "DOMINION SHIP SERVICES LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59343"
+     },
+     {
+      "uid": "59344",
+      "name": "EVERLOADING LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59344"
+     },
+     {
+      "uid": "59345",
+      "name": "OLIMA SHIP SERVICES LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59345"
+     },
+     {
+      "uid": "59346",
+      "name": "Kirill Vladimirovich AVERIN",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59346"
+     },
+     {
+      "uid": "59347",
+      "name": "PORTO SHIPPING LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59347"
+     },
+     {
+      "uid": "59348",
+      "name": "PROGRESSIVE TANKERS LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59348"
+     },
+     {
+      "uid": "59350",
+      "name": "SELMA SHIPPING LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59350"
+     },
+     {
+      "uid": "59351",
+      "name": "NAEMA TRADING LP",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59351"
+     },
+     {
+      "uid": "59354",
+      "name": "VICTORIA SHIPPING VENTURES LLC FZ",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59354"
+     },
+     {
+      "uid": "59355",
+      "name": "AMSTRAD MARITIME CO., LIMITED",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59355"
+     },
+     {
+      "uid": "59356",
+      "name": "SYNC SOLUTION, SRL",
+      "detail": "[\"IRAN-EO13902\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59356"
+     },
+     {
+      "uid": "59357",
+      "name": "BUREVESTMARIN LLC",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59357"
+     },
+     {
+      "uid": "59359",
+      "name": "LAKAN PRISON",
+      "detail": "[\"CAATSA - IRAN\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59359"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "49498",
+      "name": "3NOD DIGITAL HONG KONG LIMITED",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49498"
+     },
+     {
+      "uid": "58739",
+      "name": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58739"
+     }
+    ],
+    "addedCount": 35,
+    "removedCount": 2,
+    "updatedCount": 3
    },
    "csl": {
     "added": [],
