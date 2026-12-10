@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T02:50:11.520Z",
+ "generatedAt": "2026-12-10T07:02:17.987Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1516,6 +1516,221 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 1
+   }
+  },
+  "2026-12-10": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "58877",
+      "name": "Susana GUTIERREZ AGUIRRE",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58877"
+     },
+     {
+      "uid": "58878",
+      "name": "RANCHO ELIZABETH",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58878"
+     },
+     {
+      "uid": "58994",
+      "name": "Edgar Ruben BERRELLEZ PELAYO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58994"
+     },
+     {
+      "uid": "58995",
+      "name": "Alberto CABALLERO BROUSSET",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58995"
+     },
+     {
+      "uid": "58996",
+      "name": "Daniel ESPERON OTERO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58996"
+     },
+     {
+      "uid": "58998",
+      "name": "CUSTODIA REVENUE",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58998"
+     },
+     {
+      "uid": "59000",
+      "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59000"
+     },
+     {
+      "uid": "59001",
+      "name": "KVY LA CRUZ, S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59001"
+     },
+     {
+      "uid": "59002",
+      "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59002"
+     },
+     {
+      "uid": "59003",
+      "name": "VACACIONES VG, S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59003"
+     },
+     {
+      "uid": "59190",
+      "name": "Roberto MEDRANO PALOMERA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59190"
+     },
+     {
+      "uid": "59191",
+      "name": "Gabriel CUEVA COVARRUBIAS",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59191"
+     },
+     {
+      "uid": "59192",
+      "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59192"
+     },
+     {
+      "uid": "59193",
+      "name": "SIDERCO S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59193"
+     },
+     {
+      "uid": "59194",
+      "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59194"
+     },
+     {
+      "uid": "59195",
+      "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59195"
+     },
+     {
+      "uid": "59196",
+      "name": "Raul MORIN FLORES",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59196"
+     },
+     {
+      "uid": "59197",
+      "name": "Jose Antonio MACHUCA BAILON",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59197"
+     },
+     {
+      "uid": "59198",
+      "name": "Fernando Antonio OLAZABA RAZO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59198"
+     },
+     {
+      "uid": "59199",
+      "name": "Jose Manuel ROJAS GARCIA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59199"
+     },
+     {
+      "uid": "59200",
+      "name": "Jose Ranferi MURILLO PINEDA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59200"
+     },
+     {
+      "uid": "59201",
+      "name": "Eduardo ARELLANO SANCHEZ",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59201"
+     },
+     {
+      "uid": "59202",
+      "name": "Ranferi Eduardo MURILLO PINEDA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59202"
+     },
+     {
+      "uid": "59204",
+      "name": "Hector Ivan MACHAIN CHAVARIN",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59204"
+     },
+     {
+      "uid": "59205",
+      "name": "Virginio CONEJO CHAVEZ",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59205"
+     },
+     {
+      "uid": "59206",
+      "name": "Conrrado GARCIA ROJAS",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59206"
+     },
+     {
+      "uid": "59207",
+      "name": "Maclovio DOMINGUEZ AGRAZ",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59207"
+     },
+     {
+      "uid": "59208",
+      "name": "Carlos Vidal MEZA ESPINOSA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59208"
+     },
+     {
+      "uid": "59209",
+      "name": "Salvador Ulises PARRA MARMOLEJO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59209"
+     },
+     {
+      "uid": "59210",
+      "name": "Jorge Luis ISIORDIA MARQUEZ",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59210"
+     },
+     {
+      "uid": "59211",
+      "name": "Martin LARIOS GARCIA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59211"
+     },
+     {
+      "uid": "59212",
+      "name": "Edgar Eduardo MARMOLEJO CARMONA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59212"
+     },
+     {
+      "uid": "59213",
+      "name": "Nicolas RIVERA NAVARRO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59213"
+     }
+    ],
+    "removed": [],
+    "addedCount": 33,
+    "removedCount": 0,
+    "updatedCount": 4
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 2
    }
   }
  }
