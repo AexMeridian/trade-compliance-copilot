@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:02:17.987Z",
+ "generatedAt": "2026-12-11T08:36:49.326Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1731,6 +1731,35 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 2
+   }
+  },
+  "2026-12-11": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "59360",
+      "name": "Sa'ad bin Atef AL-AWLAKI",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59360"
+     },
+     {
+      "uid": "59361",
+      "name": "Ibrahim Ahmed Mahmoud AL-QOSI",
+      "detail": "[\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59361"
+     }
+    ],
+    "removed": [],
+    "addedCount": 2,
+    "removedCount": 0,
+    "updatedCount": 6
+   },
+   "un_sanctions": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 12
    }
   }
  }
