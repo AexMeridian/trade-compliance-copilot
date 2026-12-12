@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:36:49.326Z",
+ "generatedAt": "2026-12-12T08:54:11.761Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1760,6 +1760,22 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 12
+   }
+  },
+  "2026-12-12": {
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 1
+   },
+   "uk_sanctions": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 56
    }
   }
  }
