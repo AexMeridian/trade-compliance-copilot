@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:58:30.825Z",
+ "generatedAt": "2026-12-14T07:07:02.177Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1785,6 +1785,29 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 1
+   }
+  },
+  "2026-12-14": {
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 1
+   },
+   "uk_sanctions": {
+    "added": [
+     {
+      "uid": "CYB0130",
+      "name": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+      "detail": "The Cyber (Sanctions) (EU Exit) Regulations 2020",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "removed": [],
+    "addedCount": 1,
+    "removedCount": 0,
+    "updatedCount": 0
    }
   }
  }
