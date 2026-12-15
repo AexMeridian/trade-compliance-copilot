@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T07:07:02.177Z",
+ "generatedAt": "2026-12-15T13:23:44.502Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1806,6 +1806,137 @@
     ],
     "removed": [],
     "addedCount": 1,
+    "removedCount": 0,
+    "updatedCount": 0
+   }
+  },
+  "2026-12-15": {
+   "csl": {
+    "added": [
+     {
+      "uid": "0405dc367348a004f096601be1d77c4725419d228e7fd98cd82169f7",
+      "name": "MSFusion Sdn. Bhd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "eb572369d0e8ae32274fcfc9b903e0fb63f83f2c0022b01809c55a35",
+      "name": "Pt Megaspeed International",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f32af712a3a009c99e6879c172076211bb1266ae8856436367d3a810",
+      "name": "Speedmatrix Sdn Bhd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "eff6d01e172a6a85ab98bad4280a0720d55300ed5823c7fd38c7010c",
+      "name": "Apex Enterprise Solutions (Singapore) Private Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "974a8e21b5ab910a66659da01fbe14c49bb17d40903030622200c833",
+      "name": "Megaspeed International Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "dad923ee88b78f934fcf618987dadca8a3ff3850df0f5df4b0144f0a",
+      "name": "Swiftdata Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ff40c0232c0e5712bd0e9596e968b61ee5fa141a3eb8e2f9da6e3d38",
+      "name": "Megaspeed (Thailand) Co., Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8f526eccafb0bbafc7879dc0b86a50db4590b43f77cb91a53ca22fd0",
+      "name": "54th Research Institute of China",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "de431698ab286b3772cb406d5abf9902b20be16e0b0492be09c3c78f",
+      "name": "54th Research Institute of China",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "d02b8b1b6c44a506d66c3f311b5baebf5e90f77a2c4eeee49a4cee99",
+      "name": "MSFusion Sdn. Bhd.",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "ca503b02739d0bd6d033c3209e21ad252569a805bcbc7976a113f9c4",
+      "name": "Pt Megaspeed International",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "e3bb180c90a07b1fb835ff2d62cfe3b48025f4f0582013688af42544",
+      "name": "Speedmatrix Sdn Bhd.",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "bbd2e9b253e503a266315636753d45619f615ab4e29ae7c0840469b6",
+      "name": "Apex Enterprise Solutions (Singapore) Private Limited",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "815c588a6bc1e467bd71c20da9fd7b4f80c7f3aaa839a5782c2f2343",
+      "name": "Megaspeed International Pte. Ltd.",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "d22d9bb498b648bd88087f228e85182ae1ffd7233bceed3a5be2818c",
+      "name": "Swiftdata Pte. Ltd.",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     },
+     {
+      "uid": "0b0aa2e3730dad172f9b53b0ab2a6f8be1f85313eed79567c43570d2",
+      "name": "Megaspeed (Thailand) Co., Ltd.",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     }
+    ],
+    "addedCount": 8,
+    "removedCount": 8,
+    "updatedCount": 1
+   },
+   "uk_sanctions": {
+    "added": [
+     {
+      "uid": "SSU0014",
+      "name": "Johnson OLONY",
+      "detail": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     },
+     {
+      "uid": "SSU0015",
+      "name": "Paul Nang MAJOK",
+      "detail": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     },
+     {
+      "uid": "SSU0016",
+      "name": "Oyet Nathaniel PIERINO",
+      "detail": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     },
+     {
+      "uid": "SSU0017",
+      "name": "Thomas CIRILLO",
+      "detail": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "removed": [],
+    "addedCount": 4,
     "removedCount": 0,
     "updatedCount": 0
    }
