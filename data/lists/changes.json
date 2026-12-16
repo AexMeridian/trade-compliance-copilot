@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:07:10.641Z",
+ "generatedAt": "2026-12-16T23:29:02.075Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1991,19 +1991,422 @@
       "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
       "detail": "[\"CYBER4\"]",
       "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59396"
+     },
+     {
+      "uid": "56444",
+      "name": "Khadaff Travaldo WHYMS",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56444"
+     },
+     {
+      "uid": "56522",
+      "name": "Domonick Cordell DELANCY",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56522"
+     },
+     {
+      "uid": "56523",
+      "name": "Darren Arthur FERGUSON",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56523"
+     },
+     {
+      "uid": "56524",
+      "name": "Joshua McDonald SCAVELLA",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56524"
+     },
+     {
+      "uid": "56525",
+      "name": "Riccardo Adolphus DAVIS",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56525"
+     },
+     {
+      "uid": "56526",
+      "name": "Prince Albert SYMONETTE",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56526"
+     },
+     {
+      "uid": "56528",
+      "name": "TOP NOTCH BUILDERS LIMITED",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56528"
+     },
+     {
+      "uid": "56529",
+      "name": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56529"
+     },
+     {
+      "uid": "56530",
+      "name": "Samson Robert HIELD",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56530"
+     },
+     {
+      "uid": "56531",
+      "name": "Alecia Shawjuan BOWE",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56531"
+     },
+     {
+      "uid": "56532",
+      "name": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56532"
+     },
+     {
+      "uid": "56533",
+      "name": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56533"
+     },
+     {
+      "uid": "56534",
+      "name": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56534"
+     },
+     {
+      "uid": "56652",
+      "name": "Mario Alexander BOWE JR.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56652"
+     },
+     {
+      "uid": "56653",
+      "name": "Ricardo MEDINA MARMOLEJO",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56653"
+     },
+     {
+      "uid": "56654",
+      "name": "Elvis Elkana OLIVER",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56654"
+     },
+     {
+      "uid": "56732",
+      "name": "Pedro Vincent SMITH",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56732"
+     },
+     {
+      "uid": "56734",
+      "name": "Sheikh Vashon ELLIS",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56734"
+     },
+     {
+      "uid": "56736",
+      "name": "Danny DAVIDSON",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56736"
+     },
+     {
+      "uid": "56738",
+      "name": "Vandyke SEYMOUR",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56738"
+     },
+     {
+      "uid": "56739",
+      "name": "Raleigh SEYMOUR",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56739"
+     },
+     {
+      "uid": "56741",
+      "name": "Dwayne Andrew BASSETT",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56741"
+     },
+     {
+      "uid": "59352",
+      "name": "C6-JET",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59352"
+     },
+     {
+      "uid": "59353",
+      "name": "K.W. PAVING LTD.",
+      "detail": "[\"ILLICIT-DRUGS-EO14059\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59353"
      }
     ],
-    "removed": [],
-    "addedCount": 8,
-    "removedCount": 0,
-    "updatedCount": 1
+    "removed": [
+     {
+      "uid": "18939",
+      "name": "WAKED MONEY LAUNDERING ORGANIZATION",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18939"
+     },
+     {
+      "uid": "18940",
+      "name": "Nidal Ahmed WAKED HATUM",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18940"
+     },
+     {
+      "uid": "18941",
+      "name": "Abdul Mohamed WAKED FARES",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18941"
+     },
+     {
+      "uid": "18942",
+      "name": "Gazy WAKED HATUM",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18942"
+     },
+     {
+      "uid": "18943",
+      "name": "Jalal Ahmed WAKED HATUM",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18943"
+     },
+     {
+      "uid": "18944",
+      "name": "Ali WAKED HATUM",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18944"
+     },
+     {
+      "uid": "18950",
+      "name": "VIDA PANAMA (ZONA LIBRE) S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18950"
+     },
+     {
+      "uid": "18951",
+      "name": "GRUPO WISA, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18951"
+     },
+     {
+      "uid": "18952",
+      "name": "GRUPO W S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=18952"
+     },
+     {
+      "uid": "19130",
+      "name": "Mohamed Abdo WAKED DARWICH",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19130"
+     },
+     {
+      "uid": "19144",
+      "name": "GRUPO CIMA PANAMA, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19144"
+     },
+     {
+      "uid": "19146",
+      "name": "INMOBILIARIA ROYPAL, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19146"
+     },
+     {
+      "uid": "19147",
+      "name": "FELIX B. MADURO S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19147"
+     },
+     {
+      "uid": "19149",
+      "name": "PANLI HOLDINGS, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19149"
+     },
+     {
+      "uid": "19150",
+      "name": "NARANJO ABAJO, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19150"
+     },
+     {
+      "uid": "19151",
+      "name": "SOHO DEVELOPERS, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19151"
+     },
+     {
+      "uid": "19155",
+      "name": "XZACT, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19155"
+     },
+     {
+      "uid": "19156",
+      "name": "ALBORADA S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19156"
+     },
+     {
+      "uid": "19157",
+      "name": "ALBORADA GARDENS, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19157"
+     },
+     {
+      "uid": "19158",
+      "name": "HOTELERA MUNDIAL, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19158"
+     },
+     {
+      "uid": "19159",
+      "name": "V.P. PROPERTIES, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19159"
+     },
+     {
+      "uid": "19161",
+      "name": "SEGOVIA IMPORT & EXPORT CORP.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19161"
+     },
+     {
+      "uid": "19162",
+      "name": "PANAMA-CHILE INTERNACIONAL, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19162"
+     },
+     {
+      "uid": "19165",
+      "name": "PLAZA MILENIO, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19165"
+     },
+     {
+      "uid": "19167",
+      "name": "BIENES RAICES DEL CARIBE, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19167"
+     },
+     {
+      "uid": "19168",
+      "name": "CACIQUE 1 S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19168"
+     },
+     {
+      "uid": "19170",
+      "name": "LA GRAN VIA ZONA LIBRE, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19170"
+     },
+     {
+      "uid": "19172",
+      "name": "RESIDENCIAL CANAL VIEW, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19172"
+     },
+     {
+      "uid": "19174",
+      "name": "INMOBILIARIA J & M CORP",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19174"
+     },
+     {
+      "uid": "19175",
+      "name": "NUTRISHOP, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19175"
+     },
+     {
+      "uid": "19176",
+      "name": "SISTEMA CORESCO, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19176"
+     },
+     {
+      "uid": "19178",
+      "name": "INVERSIONES LDT, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19178"
+     },
+     {
+      "uid": "19179",
+      "name": "SERVICIO DE EQUIPO RODANTE INCORPORADO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19179"
+     },
+     {
+      "uid": "19180",
+      "name": "MALALA 786, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19180"
+     },
+     {
+      "uid": "19182",
+      "name": "WAYSIDE CORPORATION",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19182"
+     },
+     {
+      "uid": "19183",
+      "name": "GLENDOR FINANCE S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19183"
+     },
+     {
+      "uid": "19184",
+      "name": "LA RIVIERA, PANAMA, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19184"
+     },
+     {
+      "uid": "19186",
+      "name": "WAREHOUSE OUTLETS, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19186"
+     },
+     {
+      "uid": "19187",
+      "name": "TROLL PROPERTIES, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19187"
+     },
+     {
+      "uid": "19188",
+      "name": "INMOBILIARIA MULTI-TIENDAS, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19188"
+     },
+     {
+      "uid": "19190",
+      "name": "DISTRIBUIDORA MARBELLA, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19190"
+     },
+     {
+      "uid": "19193",
+      "name": "LAGUNA MAR INTERNACIONAL, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19193"
+     },
+     {
+      "uid": "19194",
+      "name": "VISION 20-20, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19194"
+     },
+     {
+      "uid": "19195",
+      "name": "GRUPO CEDRO PANAMA S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19195"
+     },
+     {
+      "uid": "19198",
+      "name": "ADJUSTMENT BUSINESS CORP.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19198"
+     },
+     {
+      "uid": "19199",
+      "name": "MEDAL INVERSIONES, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19199"
+     },
+     {
+      "uid": "19202",
+      "name": "DESARROLLO URBANISTICO DEL ATLANTICO, S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19202"
+     },
+     {
+      "uid": "19308",
+      "name": "WESTLINE ENTERPRISES, INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19308"
+     },
+     {
+      "uid": "40205",
+      "name": "Myong Chol KIM",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=40205"
+     }
+    ],
+    "addedCount": 32,
+    "removedCount": 49,
+    "updatedCount": 7
    },
    "csl": {
     "added": [],
     "removed": [],
     "addedCount": 0,
     "removedCount": 0,
-    "updatedCount": 2
+    "updatedCount": 4
+   },
+   "uk_sanctions": {
+    "added": [],
+    "removed": [
+     {
+      "uid": "RUS1359",
+      "name": "Anzhelika Khan",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "addedCount": 0,
+    "removedCount": 1,
+    "updatedCount": 16
    }
   }
  }
