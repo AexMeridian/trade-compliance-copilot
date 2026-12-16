@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:23:44.502Z",
+ "generatedAt": "2026-12-16T08:07:10.641Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -1939,6 +1939,71 @@
     "addedCount": 4,
     "removedCount": 0,
     "updatedCount": 0
+   }
+  },
+  "2026-12-16": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "59321",
+      "name": "LEAP SOMNANG SECURITY CO., LTD.",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59321"
+     },
+     {
+      "uid": "59323",
+      "name": "Ban SOPHAT",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59323"
+     },
+     {
+      "uid": "59327",
+      "name": "Phat KIMLEAP",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59327"
+     },
+     {
+      "uid": "59331",
+      "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59331"
+     },
+     {
+      "uid": "59336",
+      "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59336"
+     },
+     {
+      "uid": "59362",
+      "name": "ZD SECURITY CO., LTD.",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59362"
+     },
+     {
+      "uid": "59363",
+      "name": "DARA SECURITY SERVICE CO., LTD.",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59363"
+     },
+     {
+      "uid": "59396",
+      "name": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+      "detail": "[\"CYBER4\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59396"
+     }
+    ],
+    "removed": [],
+    "addedCount": 8,
+    "removedCount": 0,
+    "updatedCount": 1
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 2
    }
   }
  }
