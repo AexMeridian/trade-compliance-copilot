@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:29:02.075Z",
+ "generatedAt": "2026-12-17T21:23:48.562Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -2407,6 +2407,41 @@
     "addedCount": 0,
     "removedCount": 1,
     "updatedCount": 16
+   }
+  },
+  "2026-12-17": {
+   "sdn": {
+    "added": [],
+    "removed": [
+     {
+      "uid": "51269",
+      "name": "Daniella Desiree CABELLO CONTRERAS",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=51269"
+     }
+    ],
+    "addedCount": 0,
+    "removedCount": 1,
+    "updatedCount": 2
+   },
+   "uk_sanctions": {
+    "added": [
+     {
+      "uid": "RUS3829",
+      "name": "IMO 9299135",
+      "detail": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "RUS3121",
+      "name": "MANDALA",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "addedCount": 1,
+    "removedCount": 1,
+    "updatedCount": 15
    }
   }
  }
