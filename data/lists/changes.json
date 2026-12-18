@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:23:48.562Z",
+ "generatedAt": "2026-12-18T21:15:28.439Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -2442,6 +2442,297 @@
     "addedCount": 1,
     "removedCount": 1,
     "updatedCount": 15
+   }
+  },
+  "2026-12-18": {
+   "sdn": {
+    "added": [
+     {
+      "uid": "59364",
+      "name": "Gustavo Renan ROCA SANCHEZ",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59364"
+     },
+     {
+      "uid": "59365",
+      "name": "Yuri CORONA CHAVEZ",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59365"
+     },
+     {
+      "uid": "59366",
+      "name": "Roy Luis RECIO CARBAJAL",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59366"
+     },
+     {
+      "uid": "59367",
+      "name": "Iltaph KHALIQ",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59367"
+     },
+     {
+      "uid": "59368",
+      "name": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59368"
+     },
+     {
+      "uid": "59369",
+      "name": "MULTISERF TRADE SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59369"
+     },
+     {
+      "uid": "59370",
+      "name": "Leonor de los Dolores ESTRADA JIMENEZ",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59370"
+     },
+     {
+      "uid": "59371",
+      "name": "INTERAUDIT SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59371"
+     },
+     {
+      "uid": "59372",
+      "name": "CONSULTORIA ECONOMICA CANEC SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59372"
+     },
+     {
+      "uid": "59373",
+      "name": "CENTRO INTERNACIONAL DE LA HABANA SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59373"
+     },
+     {
+      "uid": "59374",
+      "name": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59374"
+     },
+     {
+      "uid": "59375",
+      "name": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59375"
+     },
+     {
+      "uid": "59376",
+      "name": "SOCIEDAD MERCANTIL ALBUS SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59376"
+     },
+     {
+      "uid": "59377",
+      "name": "SUMAI SA",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59377"
+     },
+     {
+      "uid": "59390",
+      "name": "SHANGHAI BREEZE SHIPPING CO LTD",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59390"
+     },
+     {
+      "uid": "59391",
+      "name": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59391"
+     },
+     {
+      "uid": "59392",
+      "name": "Gangaikondan Ramasubramaniyan KRISHNAMURTHI",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59392"
+     },
+     {
+      "uid": "59397",
+      "name": "MANIAC MURDER CULT",
+      "detail": "[\"FTO\",\"SDGT\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59397"
+     },
+     {
+      "uid": "59403",
+      "name": "U M KHONA AND CO",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59403"
+     },
+     {
+      "uid": "59404",
+      "name": "Harsh Jayant LAPSIA",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59404"
+     },
+     {
+      "uid": "59405",
+      "name": "Jayant Laxmichand LAPSIA",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59405"
+     },
+     {
+      "uid": "59407",
+      "name": "SARMAYEH BONYAN FARAD COMPANY",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59407"
+     },
+     {
+      "uid": "59408",
+      "name": "BHD DIS TICARET ANONIM SIRKETI",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59408"
+     },
+     {
+      "uid": "59409",
+      "name": "ARYA POLIMER NIKAN MEHR CO",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59409"
+     },
+     {
+      "uid": "59410",
+      "name": "EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59410"
+     },
+     {
+      "uid": "59411",
+      "name": "Kadir Fikret GULYUVA",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59411"
+     },
+     {
+      "uid": "59422",
+      "name": "QAA ALBAHAR MARINE SERVICES",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59422"
+     },
+     {
+      "uid": "59423",
+      "name": "GAS CONCEPT",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59423"
+     },
+     {
+      "uid": "59424",
+      "name": "SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59424"
+     },
+     {
+      "uid": "59425",
+      "name": "AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59425"
+     },
+     {
+      "uid": "59426",
+      "name": "BRIDGE ALNAHDAH UNITED INVESTMENT",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59426"
+     },
+     {
+      "uid": "59427",
+      "name": "SALAM AND CO",
+      "detail": "[\"IRAN-EO13846\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59427"
+     },
+     {
+      "uid": "59430",
+      "name": "EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE",
+      "detail": "[\"CUBA-EO14404\"]",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59430"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "55083",
+      "name": "BABYLON NAVIGATION DMCC",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55083"
+     },
+     {
+      "uid": "55084",
+      "name": "ADENA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55084"
+     },
+     {
+      "uid": "55085",
+      "name": "TRYFO NAVIGATION INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55085"
+     },
+     {
+      "uid": "55086",
+      "name": "LILIANA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55086"
+     },
+     {
+      "uid": "55089",
+      "name": "ODIAR MANAGEMENT S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55089"
+     },
+     {
+      "uid": "55090",
+      "name": "CAMILLA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55090"
+     },
+     {
+      "uid": "55091",
+      "name": "TOPSAIL SHIPHOLDING INC.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55091"
+     },
+     {
+      "uid": "55092",
+      "name": "DELFINA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55092"
+     },
+     {
+      "uid": "55093",
+      "name": "KEELY SHIPTRADE LIMITED",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55093"
+     },
+     {
+      "uid": "55094",
+      "name": "BIANCA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55094"
+     },
+     {
+      "uid": "55095",
+      "name": "PANAREA MARINE S.A.",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55095"
+     },
+     {
+      "uid": "55096",
+      "name": "ROBERTA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55096"
+     },
+     {
+      "uid": "55097",
+      "name": "ALEXANDRA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55097"
+     },
+     {
+      "uid": "55098",
+      "name": "BELLAGIO",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55098"
+     },
+     {
+      "uid": "55100",
+      "name": "PAOLA",
+      "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=55100"
+     }
+    ],
+    "addedCount": 33,
+    "removedCount": 15,
+    "updatedCount": 5
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 2
    }
   }
  }
