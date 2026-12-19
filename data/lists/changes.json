@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:15:28.439Z",
+ "generatedAt": "2026-12-19T20:24:23.773Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -2733,6 +2733,310 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 2
+   }
+  },
+  "2026-12-19": {
+   "csl": {
+    "added": [
+     {
+      "uid": "40f5a6d2da2ad13d77623a8411528eff946e020956f8c35e23cf8e48",
+      "name": "Megaspeed International Sdn. Bhd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "fb75d5b48f2ace44a1f9a07c7b8a122b59f848b8ba075bc43b019a89",
+      "name": "Novagate Cloud Brazil LTDA",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "5c81f97b827e8ce0fcdf94264585b4b67530b625dcc214920e07200a",
+      "name": "Alprotek Technology Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "7da797fc2d8cc75110d1c7706333789a986e81fa75bf3ce2a20a4ff0",
+      "name": "Global Chip Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "827d42df8af2376101325e6c0e1a9edfa4ba58ad83ee17824a7f612f",
+      "name": "Wild Bidder Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "5efdf9d62d14406e541e3f678b1943804c6449ac2050e1dcdc8515af",
+      "name": "Novagate Cloud",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8d68d33b44953df97d32c5d7d35cc5d50345625bc81a389c3da2cd6f",
+      "name": "Pt Megaspeed International Indonesia",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "508ac71c36e79a7b1f5bdbc3b317d5c6f28897546dbc070a19cb1c50",
+      "name": "PT. Novagate Cloud Indonesia",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "99a0de5205f6fbc02bce98269e25a04f360b2eff9db80847a98d3a43",
+      "name": "NHP Solution Co., Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "402b65dc4abf38b568d68647336203ff6d9cc5ec7771875bacee90d9",
+      "name": "Ubitus KK",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "5d84ab190c04efb286d1ccbf1c200255d1d76863a68d9c45522d0f13",
+      "name": "Visual Technology Inc.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "2e64bb0cfbe780e65f602b345dc1840c057332d698b7d553ab3f54a0",
+      "name": "Aolani Cloud Sdn Bhd",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ea221b39772d3722b19597008bb56808e60c7bfec503d3dc6c6f3132",
+      "name": "Cosmos International Consultancy",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "b8cabd527223756cbcfe6f675347160556eb765dd3b01884fcee2b1a",
+      "name": "CHK Trading Sdn Bhd",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f6a19467cbb70b96bc481551749e97336803f90b6064101550be3756",
+      "name": "Fusion Digital Sdn. Bhd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "bd5eae75ef775198f7dd55f38414bb7b85c8bf4a5762a69924ba1b94",
+      "name": "Gamma Ilham Sdn. Bhd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "2ca72efd55a0b2754153fbcff499d9aa7fccae53a0e3e521bf8adf3f",
+      "name": "Greaterheat Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "0c4dc6562b1d7d8376566c90086b1c5a5220d22adb4115bd55b45823",
+      "name": "Novagate Cloud Sdn Bhd",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "6f75f8c876dd8efe60698747616c5d50a27c8fc152cb94843f1bd4c2",
+      "name": "Titan AI Tech Pte Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "1e4ad50d9fbe5cd4e50f0876eb9aa86a96adf2c1e8263f6b92c44bd3",
+      "name": "ZData Computility",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "036d07dac0b93e2bfe45e2833db49bed1e7b309a486eea23928f4bb1",
+      "name": "Quality Solutions",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "658a6a3797dfaa1c1a7baea042448d5fe29ee705093b30edd835ac3f",
+      "name": "Aolani Cloud Pte Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "33e65ecf5ce589c36fe578f3ae08a05047fe5e5cb65a25a2eb55490c",
+      "name": "Aperia International Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f9b1e93cb09563350c80a1462873de45877c159505b872ed5df83f75",
+      "name": "A-Speed Infotech Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ea31ce5933598b12eb1f932cb717f7188426798f7105704d0ab95cd6",
+      "name": "Aurica Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "972f78b5917202495f64868d95d40a621b19847d4773ec8112bb69c8",
+      "name": "DSPA-Asia Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "d3ff9bb813958cbc124431fbea877d62ff1e9bb4057e8352abd7245d",
+      "name": "ICool Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "3cbd14858ad8614e24ad768752b7d2095d962624b8464629bfa82b13",
+      "name": "IP Management Service Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "ebe395093d3390b8248c9bda01a872af8482cd559ccae5f6e10fe99f",
+      "name": "Metacarbon Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "a776255551e698337cbb5f187f506ffe6c3609abbd4d7545f08fe0d2",
+      "name": "Pilot Cloud Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "c5ed4def12fcb47b6fbc66978ab8da69d7925164b7b5b08cd3199879",
+      "name": "Novagate Cloud Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "4190c3375a6a8ba887cd805a70fecd6bec09dab793cfcbafd6aecf52",
+      "name": "ZData Cloud Technology Pte. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "5737d572bf01d7c1cde38f21351819c89b3b541890e692b1eda0c8b4",
+      "name": "Mind SJ Corporation",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "e2b6c7d53fce5988d616df8f16452c9ebaf865be6cc7556bcc252fbc",
+      "name": "Air Tiger Express Logistics (Taiwan) Co. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "fda5eb32b932e964af1b1551cf79ae2c6736778b176430c482d03b82",
+      "name": "Flying Tiger Technology Co. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "60010c4072ef76dc8b4e11295cdfb44b2630186785b158778b10bcb1",
+      "name": "Fortune Global Logistics Co.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "15b22a2415c9ef8a942d38b34e4d02ed2f540114e67975c17e3965ad",
+      "name": "Long Wins Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8a07eac2c5a62637fe1dab7e1b126c7f5819d21f91a894861bd69538",
+      "name": "Peng Zhilong",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "45b8993bed43395333bf644470a2fc457d1f012694030b6acaedc5a7",
+      "name": "Redstone Auto Electrics Co. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "cffe8fb905b5b718ab1d816d1f5e423375fcfe67a2159c59b3725e02",
+      "name": "Shang Fu Co. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "9e524613438d96443e1953120be3cf8d0a6b6872000c34c6b5ca6db1",
+      "name": "Skardin Industrial Corporation",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "4001e42fc46a2cd43482011e6a973ab6bc24891baa50c2dacbe7265e",
+      "name": "Super Pendl Technology Co. Ltd.",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "17ea95eada5f1dede6bd1d00613576e14c51562c32e6bbd1f3d31175",
+      "name": "Ubitus Taiwan Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8c4af8130edb0916f0826e55d39a707065768976ffadb0829192e667",
+      "name": "Wang Kai-Ping",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "c1e2115b700b407d800bd3185aad3f686ace3d93ff147634f7c20aaf",
+      "name": "Novagate Cloud Company Limited",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "8b4264496f6c38bd6d6a11222a73d860f26ecfa050f4a94b54d7e655",
+      "name": "Arun Raj",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "7fa0f7e91fdf31bcb571ff352437d00bb04374bde885915bd0561933",
+      "name": "Keerthi Prasannakumar",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     },
+     {
+      "uid": "f6866ae819afe6453cbb55edda7b4f17f51f6245355adfd4052ba937",
+      "name": "Phoenix Aviation FZ-LLC",
+      "detail": "Entity List (EL) - Bureau of Industry and Security",
+      "url": "https://www.bis.gov/licensing/guidance-on-end-user-and-end-use-controls-and-us-person-controls"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "eb572369d0e8ae32274fcfc9b903e0fb63f83f2c0022b01809c55a35",
+      "name": "Pt Megaspeed International",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     }
+    ],
+    "addedCount": 48,
+    "removedCount": 1,
+    "updatedCount": 3
    }
   }
  }
