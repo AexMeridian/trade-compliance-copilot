@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:37:37.491Z",
+ "generatedAt": "2026-12-21T23:42:56.022Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -3046,6 +3046,34 @@
     "addedCount": 0,
     "removedCount": 0,
     "updatedCount": 1
+   }
+  },
+  "2026-12-21": {
+   "csl": {
+    "added": [
+     {
+      "uid": "995d3541637bed31f5e451033317912d4f8770daad0ac96a61220604",
+      "name": "Government of Sudan",
+      "detail": "Nonproliferation Sanctions (ACN) - State Department",
+      "url": "https://www.state.gov/bureau-of-arms-control-and-nonproliferation/nonproliferation-sanctions"
+     },
+     {
+      "uid": "108504e08b3368db6ef702380503dd938246a40b6c7b8fafb2aca94e",
+      "name": "Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)",
+      "detail": "Nonproliferation Sanctions (ACN) - State Department",
+      "url": "https://www.state.gov/bureau-of-arms-control-and-nonproliferation/nonproliferation-sanctions"
+     }
+    ],
+    "removed": [
+     {
+      "uid": "e0f5f1bf72796fe58210cc682ff700ebef0c3da048e77d0a48b719ce",
+      "name": "Andrei Gusev (Russian national)",
+      "url": "https://www.trade.gov/consolidated-screening-list"
+     }
+    ],
+    "addedCount": 2,
+    "removedCount": 1,
+    "updatedCount": 2
    }
   }
  }
