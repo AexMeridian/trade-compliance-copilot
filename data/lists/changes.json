@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:42:56.022Z",
+ "generatedAt": "2026-12-22T22:15:01.290Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -3074,6 +3074,21 @@
     "addedCount": 2,
     "removedCount": 1,
     "updatedCount": 2
+   }
+  },
+  "2026-12-22": {
+   "uk_sanctions": {
+    "added": [],
+    "removed": [
+     {
+      "uid": "SYR0336",
+      "name": "Syriatel",
+      "url": "https://sanctionslist.fcdo.gov.uk"
+     }
+    ],
+    "addedCount": 0,
+    "removedCount": 1,
+    "updatedCount": 0
    }
   }
  }
