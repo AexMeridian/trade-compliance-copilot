@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:15:01.290Z",
+ "generatedAt": "2026-12-23T22:00:32.497Z",
  "days": {
   "2026-11-22": {
    "csl": {
@@ -3089,6 +3089,29 @@
     "addedCount": 0,
     "removedCount": 1,
     "updatedCount": 0
+   }
+  },
+  "2026-12-23": {
+   "un_sanctions": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 1
+   },
+   "csl": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 2
+   },
+   "uk_sanctions": {
+    "added": [],
+    "removed": [],
+    "addedCount": 0,
+    "removedCount": 0,
+    "updatedCount": 21
    }
   }
  }
