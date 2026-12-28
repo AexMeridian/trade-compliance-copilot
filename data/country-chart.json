@@ -1,5 +1,5 @@
 {
- "amended": "2025-09-30",
+ "amended": "2026-12-10",
  "countries": {
   "AD": {
    "name": "Andorra",
@@ -2322,6 +2322,22 @@
    "marked": [
     "CB1",
     "CB2",
+    "NP1",
+    "NS1",
+    "NS2",
+    "MT1",
+    "RS1",
+    "RS2",
+    "CC1",
+    "CC3"
+   ]
+  },
+  "SY": {
+   "name": "Syria",
+   "marked": [
+    "CB1",
+    "CB2",
+    "CB3",
     "NP1",
     "NS1",
     "NS2",
