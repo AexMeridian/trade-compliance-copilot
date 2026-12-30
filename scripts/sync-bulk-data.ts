@@ -126,21 +126,40 @@ async function main() {
   const completeTotals: Record<string, boolean> = { hts: false, schedule_b: false };
 
   if (ONLY.includes('hts')) {
-    let failed = 0;
-    for (const chapter of HTS_CHAPTERS) {
+    // USITC has been returning HTTP 403 for low chapter numbers specifically, every run, for weeks, while every
+    // chapter after them succeeds. Low chapters are fetched first, so this matches a short-lived burst/rate block
+    // on USITC's side rather than something about those chapters: the fetchText retries (up to 20s of backoff) plus
+    // the 300ms gap per chapter already spend a few minutes getting through them, and everything after keeps working.
+    // A chapter that still fails gets one more try at the very end of the run, once the rest of the schedule (several
+    // more minutes of successful traffic) has gone by, in case that is enough for a time-based block to have cleared.
+    const fetchChapter = async (chapter: number, label: string): Promise<string | null> => {
       try {
-        const { text } = await fetchText(htsChapterUrl(chapter), `HTS chapter ${chapter}`);
+        const { text } = await fetchText(htsChapterUrl(chapter), label);
         if (!text.trim().startsWith('[')) throw new Error(`HTS chapter ${chapter}: unexpected non-JSON-array response: ${text.slice(0, 120)}`);
         const api = JSON.parse(text) as HtsApiRow[];
-        if (api.length === 0) continue;
-        consider('hts', chapter, htsDrafts(chapter, api, today), fingerprint(text));
+        if (api.length > 0) consider('hts', chapter, htsDrafts(chapter, api, today), fingerprint(text));
+        return null;
       } catch (err) {
-        failed++;
-        failures.push(err instanceof Error ? err.message : String(err));
+        return err instanceof Error ? err.message : String(err);
       }
+    };
+    const retryQueue: number[] = [];
+    for (const chapter of HTS_CHAPTERS) {
+      const err = await fetchChapter(chapter, `HTS chapter ${chapter}`);
+      if (err) retryQueue.push(chapter);
       await sleep(300);
     }
-    completeTotals.hts = failed === 0;
+    const stillFailing: string[] = [];
+    if (retryQueue.length > 0) {
+      await sleep(8000);
+      for (const chapter of retryQueue) {
+        const err = await fetchChapter(chapter, `HTS chapter ${chapter} (retry pass)`);
+        if (err) stillFailing.push(err);
+        await sleep(300);
+      }
+    }
+    failures.push(...stillFailing);
+    completeTotals.hts = stillFailing.length === 0;
   }
 
   if (ONLY.includes('schedule_b')) {
