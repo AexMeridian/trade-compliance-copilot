@@ -3,7 +3,13 @@
 Everything that Claude Code and VS Code cannot do on their own: dashboard settings, account actions, paid actions, decisions and reviews that need a person.
 Claude keeps this file current. When a new item comes up it is added here, and when you finish one it moves to "Done".
 
-Last updated: 2026-11-28 (D1 read-limit fixes; item 31)
+Last updated: 2026-12-30 (CI audit-gate fix ready; USITC chapter block found; PR-bot setting still not taking effect)
+
+## New since the last update (2026-12-30)
+
+- **CI "check" workflow has been failing on every push since 2026-12-26** (`npm audit --omit=dev --audit-level=high`), including the most recent globe-rendering fix. Cause: a real HIGH-severity `react-router-dom` advisory (unauthenticated DoS + prototype pollution), plus a CRITICAL `vite` false alarm caused by `@tailwindcss/vite` being miscategorized under `dependencies` instead of `devDependencies`. The fix (bump react-router-dom, move the dependency) is written and verified locally (`npm audit` and `npm run check` both pass) but is sitting uncommitted — say "commit and push" to send it live. One moderate `fast-xml-parser` advisory remains with no non-breaking fix available; left alone.
+- **The daily "HTS and Schedule B sync" workflow has been failing every day for at least the last several weeks.** Cause: `hts.usitc.gov`'s own API returns HTTP 403 specifically for HTS chapters 1 through 10 (live animals through cereals/milling products) on every run, while the other 87 chapters keep updating fine. This is USITC's own server blocking those specific requests, not a bug in the sync code — the workflow is behaving as designed (commits what it can get, turns the run red to flag the rest). Practical effect: duty-rate data for chapters 1–10 may be stale since whenever USITC's block started. Nothing in this repo can make USITC stop blocking these requests; if you want this actively worked around (e.g., a different fetch strategy, a different source, or just living with it and spot-checking those chapters by hand), tell Claude.
+- **The "Commerce Control List pull request" and "Data update pull request" workflows are still failing**, both at the "Open the pull request" step. This matches the already-listed item 13 below (and item 4 in the 2026-11-23 update) — the repository setting Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests" does not appear to be durably turned on. Please check that setting directly; it's the only thing blocking these two bots.
 
 ## Start here: everything you need to do, in order
 
